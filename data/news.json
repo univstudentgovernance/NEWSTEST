@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T04:26:40.587706+09:00",
-  "item_count": 1347,
+  "updated_at": "2026-11-29T14:00:31.733565+09:00",
+  "item_count": 1348,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
@@ -135,6 +135,18 @@
       "id": "61631f05692133185c9b",
       "category": "기타",
       "collected_at": "2026-11-26T20:47:58.874357+00:00"
+    },
+    {
+      "title": "3년 만에 출범하는 경북대 총학생회...첫 주요현안 ‘서울대 10개 만들기’ - 경북구미신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVVRJMkhNVFRlb082a3hVLWljZ1o0SVBNeVoyMzBzd3dia3ZMcnlJUmo2cnhoQTVWcHN2VXlCVmtlckdRbHdwTWFNb2NSXzBmZmFmV3VUNzFrQko1SEJ2Nld6eVdva2UxU2c?oc=5",
+      "summary": "3년 만에 출범하는 경북대 총학생회...첫 주요현안 ‘서울대 10개 만들기’ 경북구미신문",
+      "source": "경북구미신문",
+      "published_at": "2026-11-25T17:00:33+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "8efd787f958446112959",
+      "category": "기타",
+      "collected_at": "2026-11-29T05:00:01.742064+00:00"
     },
     {
       "title": "[속보] 제39대 세종총학에 선본 ‘FLOW’ 당선 - 고대신문",
