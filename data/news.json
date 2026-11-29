@@ -1,9 +1,45 @@
 {
-  "updated_at": "2026-11-29T14:00:31.733565+09:00",
-  "item_count": 1348,
+  "updated_at": "2026-11-30T04:49:20.060771+09:00",
+  "item_count": 1351,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? - 연세춘추",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hcEtTMUtRQ19TQW5yOVRHLUllQ0NGblhGQlE5VnFwWjRNdHlZQzVGZklBSmVra3BKUUNSNTFCWjdxRFVZY21MeGVUOWhoYXozWlA0RDNjSGFMR0pYU0NjYmM0b01NLVdERm1lZXJyTQ?oc=5",
+      "summary": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? 연세춘추",
+      "source": "연세춘추",
+      "published_at": "2026-11-29T13:37:50+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4a5e4dcef8aae68ee5b7",
+      "category": "선거·조직",
+      "collected_at": "2026-11-29T19:48:46.450481+00:00"
+    },
+    {
+      "title": "세 번 공고해도 후보 0명, 총학생회장 뽑기 어려운 대학가 - 한경매거진",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Lcm5aYnh0d2RnelFJelp4NHllR2ZPY3Y2Y0tONXdneVl6QjZCMzh2RDhoMzh4OU80eEpiZndEMkFFQ2pKSWFJVU5ZTlNHS1hWbjREZ2t5b21MblRGS1ctR2JPdzJQaXJuU3lB?oc=5",
+      "summary": "세 번 공고해도 후보 0명, 총학생회장 뽑기 어려운 대학가 한경매거진",
+      "source": "한경매거진",
+      "published_at": "2026-11-29T12:18:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "c90ed08cb78d0657dca2",
+      "category": "선거·조직",
+      "collected_at": "2026-11-29T19:48:49.846422+00:00"
+    },
+    {
+      "title": "성균인에게 묻다 – 제59대 총학생회 공약 - 성대신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ZjlSU3dDWTkwemNnWko0V2xCYjhWc3lEWmhoWHBhZDNyUFBfZGQ3NGlRU2FRUGxhaVpUQ1RxelN2VWZ5YWttN052bmZRUl9YM2VBUjk5bG5iUmQ4a3hxd3hGMUHSAWhBVV95cUxNRDNvNkUyVVhtcXJuYVFPXzVubXhsbEtrbk4tQ0xOX1djeFFWTG9vVzRCUmY4eEd4UkFZU0FkeVI2UTg0YUl4c0J3U2lHMDE3T2VUakNySFFTZE1mekRmSUF5ZTNHalRmMQ?oc=5",
+      "summary": "성균인에게 묻다 – 제59대 총학생회 공약 성대신문",
+      "source": "성대신문",
+      "published_at": "2026-11-29T10:53:39+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "de7343d46fc4738dd046",
+      "category": "복지·문화",
+      "collected_at": "2026-11-29T19:48:46.450535+00:00"
+    },
     {
       "title": "세종총학 선본 ‘FLOW’ 당선 … 3개 단과대도 새 학생회 출범 - 고대신문",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uel9EV2lrVmo0RVd5RGR0dUYyNTNBUm9HZ3dRYWV6MTVuX29JMC0xanhmWjdKX2NpQ0g4SVdKam93bHZ6V2N5RTBjbEo5R0xHUEN4SDEyaldlSmZSS0tyMjZlZVhxUXV5RGc?oc=5",
@@ -1731,6 +1767,18 @@
       "id": "ea2db43108c152b3d219",
       "category": "기타",
       "collected_at": "2026-10-30T17:35:37.428399+00:00"
+    },
+    {
+      "title": "장로회신학대학교 총학생회 ‘온정’ 교내 중고책 바자회 수익금 에코나우에 학생기부 - 디지털비즈온",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15SF9jZzQ0Y0I2REVZZkxKYmNpRHpmM0FtMEtsY3ZEaUpOUzZFZzU0cThLZjdkWHExMkJIbGI0UzViU3VDUDIxRUNyXzVqX2xsU0xzdHA5ZlYzR3JRQ2doUE5rR3lEWVhHZThFQnJ2clbSAXRBVV95cUxOQ1Z4Zi14WUswQVU2amNpdjdWeXBIZVFfM0hlemJkVlI5OHBYQTR0Qmc0MEt1ZXJvV2g3OEpGR0lpNTRSUmliOFZXZVRxYmVWa0dNdGhDdFBxLWhKRXlyZjhqS3hVNnVsX29MUmhnbkxWaGJhWA?oc=5",
+      "summary": "장로회신학대학교 총학생회 ‘온정’ 교내 중고책 바자회 수익금 에코나우에 학생기부 디지털비즈온",
+      "source": "디지털비즈온",
+      "published_at": "2026-10-29T04:50:52+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "2fa10cfd46d7e9dc4756",
+      "category": "기타",
+      "collected_at": "2026-11-29T19:48:46.452825+00:00"
     },
     {
       "title": "장로회신학대학교 총학생회 ‘온정’교내 중고책 바자회 수익금 에코나우에 학생기부 - 경기매일",
@@ -15933,18 +15981,6 @@
       "id": "4e432e55c19507fe662d",
       "category": "의결·자치",
       "collected_at": "2026-11-22T04:34:25.915535+00:00"
-    },
-    {
-      "title": "총학생회 선거 ‘부정 투표 의혹’ 사실로 밝혀져··· ‘퀘스트’ 당선 보류 및 ‘선거 무효’ 안건 상정된다 - 경희대학교 미디어센터",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1YVl2dUxPSndhdk15aGhhbC1mS0JSVzE1Uy14UmhBSlNaeU5nTGU5SXl2bDc5dlk1MVpOZG5VOHg1aVRKaHdFZE1qOGt2SmtiNy1md0ZmNW1LME5MdEVsZzVrT1AzdXd5bEd0NlRlZjVSZlkyVGc?oc=5",
-      "summary": "총학생회 선거 ‘부정 투표 의혹’ 사실로 밝혀져··· ‘퀘스트’ 당선 보류 및 ‘선거 무효’ 안건 상정된다 경희대학교 미디어센터",
-      "source": "경희대학교 미디어센터",
-      "published_at": "2025-11-29T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "feed": "Google News RSS",
-      "id": "56ffb6e1061319843fd9",
-      "category": "선거·조직",
-      "collected_at": "2026-11-21T05:09:12.168425+00:00"
     }
   ]
 }
