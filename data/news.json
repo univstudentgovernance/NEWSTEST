@@ -1,9 +1,150 @@
 {
-  "updated_at": "2026-12-01T09:48:51.800168+09:00",
-  "item_count": 1373,
+  "updated_at": "2026-12-02T18:57:54.782266+09:00",
+  "item_count": 1372,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [],
+  "failures": [
+    {
+      "source": "한국경제",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "동아일보",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
   "items": [
+    {
+      "title": "경북대 총학생회, 李 대통령에 '서울대 10개 만들기' 추가 선정 촉구 - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03b0JQOWxnSXh3SzZKSk9rdFhUY0F6LUkwaEJlUDJVX2RMT3dkV2ZZOV84ZG9KVkNFd2RTVDVLeVJSVWQ3UFV3QzZBMGhxbW5SSjdIckJybHM0Njkxc09WOHZ3azdNUkM1bzNaNDZDWdIBc0FVX3lxTE9qNWpnWGRoNExLZ1Q3Q205SEVrMFlGTVVDcWRNRzhULXVJVFJVRDg2N05DLXA4OWpxRWFwQ2N4NXp2RW96cGMzUF9mLWVsNGFWUkpOV1RsTzVVVXdTUGcyaTFER1NIdkkwS2I3UERta2d4V0U?oc=5",
+      "summary": "경북대 총학생회, 李 대통령에 '서울대 10개 만들기' 추가 선정 촉구 데일리한국",
+      "source": "데일리한국",
+      "published_at": "2026-12-02T09:10:16+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "cac73305e7190531834b",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805182+00:00"
+    },
+    {
+      "title": "연세대 행정대학원 총학생회, `2026 행정대학원의 밤` 개최 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PR00zdENqZldxTGxXM2Q3QzR3UDM5dmxDaGw1Xzk5TTBNRW0wQ2N2aWphNTNPLWYxNE1NY29QNXlFSUIxdC1uSklYTHJlNVI4S1dPanB1bGVpeUpJWk1HVFBB?oc=5",
+      "summary": "연세대 행정대학원 총학생회, `2026 행정대학원의 밤` 개최 매일신문",
+      "source": "매일신문",
+      "published_at": "2026-12-02T08:38:31+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "f1866768581c253b2e17",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805113+00:00"
+    },
+    {
+      "title": "경북대 총학, 추경호에 \"대학 키워 기업 유치\"…협의체 제안 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWC1QMk9FZmJlZTVBb09mWlRseTZNMUlsMDlYM3BMSk1jUGlGODVFWS11Zk9fdkFOTGZ1N25SRGxxTWtfUm5sZlZNb0pPZ0tURTV1SHlNTWdRdVhnLUgwcVlma1UwMzNhZjJfaFdoMWFRUy1CUFhkMC0zNWJDeThjdk9tSkhrNzlHYk51YWtxelpYbmVRS2h4aGVxNWljU0tGU2tpX0h2UDJwY0FxcVFibk9JVWxCWG5JQWt1bUFpWWp3cGRRWDFwYmFqMS1NM2M3a2lTY1VoQUZNZXUxOWxjY2tMeFNzb2c0dmZlczBzdlJwUEhmS2tDY1Y5TzAwR2ZJc3lmSU1RQmVINzZ4?oc=5",
+      "summary": "경북대 총학, 추경호에 \"대학 키워 기업 유치\"…협의체 제안 데일리안",
+      "source": "데일리안",
+      "published_at": "2026-12-02T06:17:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "dbfaa682f25e0e988ead",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805143+00:00"
+    },
+    {
+      "title": "4.3 계승·확산 앞장, 제주대 앵커사업단·총학생회 ‘청년 평화기행’ - 제주의소리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qMUM5eDNPLVI0QXo0d1pDbnlRM3JzNVRaZUhHLW1pa2NXOGpjenV0ck16Q3JOMXZSbkVzRnNRQmFSVHpqUXpmV2Y4d3d4MFc3aXJoUWFxNXNjbXVkaEtsbV92Z0F5MG9uUkdn?oc=5",
+      "summary": "4.3 계승·확산 앞장, 제주대 앵커사업단·총학생회 ‘청년 평화기행’ 제주의소리",
+      "source": "제주의소리",
+      "published_at": "2026-12-02T01:30:09+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "5e6d4b77950a638cf5c6",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805164+00:00"
+    },
+    {
+      "title": "국립한밭대, 제43대 총학생회장에 전종현…학생자치기구 새 출발 - 타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vMGZFVTY2djdXUVNmZGZBYWJ0dXlhbm9kOGZubUpoY1dyTkY4bGh6SGNLUldTUkcyYzR1RXctUFEzV1VhOVB3b1YwaXpBWFRGdTZ3Mg?oc=5",
+      "summary": "국립한밭대, 제43대 총학생회장에 전종현…학생자치기구 새 출발 타임뉴스",
+      "source": "타임뉴스",
+      "published_at": "2026-12-01T12:19:06+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "b093cba920b81be5b0c4",
+      "category": "의결·자치",
+      "collected_at": "2026-12-02T09:57:02.805248+00:00"
+    },
+    {
+      "title": "경기대 총동문회·총학, 손율 이사장 개발 의혹 경찰 수사 촉구 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51ZWlCMnZVOG8zVVk4OS1POVlyWTRtSGM5R1o5emU0MlRwTVZKSkRaNlNiT2t3UXBBRG5vZFlCM1VrMlBFNnFNeG1kOEM3ZlVwMXVmOE5BZXZocktFdXJUVDg4N09hSmxWeXB4MFZJMNIBc0FVX3lxTFBSWTJhR2xWQ2QtY2hycG8zYWpqX2M1YjJWbmQxWm0zUTc2SllYNVJrWVVBeVpSYXhNMGVER2I5SGJ1NXBENW1TVkZQYmtPeEpSaV9BNlV1VUlodDdhZF9QR3I1eFlVYi1ZUmZ0bUNtVUZQU0U?oc=5",
+      "summary": "경기대 총동문회·총학, 손율 이사장 개발 의혹 경찰 수사 촉구 뉴스웍스",
+      "source": "뉴스웍스",
+      "published_at": "2026-12-01T09:52:57+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4abeb5b54573c4349cbe",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805326+00:00"
+    },
+    {
+      "title": "국립한밭대, 학생자치기구 회장단 임명 - 충청타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeGhzUlRxYXBaaXJfVXpCVEdEVFJGRGJGTWtISVpOU0dhOXRJemNfcllvb0w0a2JOeU1YSGVHR1VGaVVfZ2NrZFZlWXB0NFllRGRoNmFObXgtU2JhcW11cjFsMnVxRG11?oc=5",
+      "summary": "국립한밭대, 학생자치기구 회장단 임명 충청타임즈",
+      "source": "충청타임즈",
+      "published_at": "2026-12-01T09:41:00+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "0291c14388b78189a2b5",
+      "category": "의결·자치",
+      "collected_at": "2026-12-02T09:57:04.334348+00:00"
+    },
+    {
+      "title": "경기대 동문·총학 대표단 \"이사장이 부동산 개발 대가로 경제적 지원 받아\" - 교육플러스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZT3JpWFZ6RHNONlBwdjNoZzd6c0w0WkVkQTJzOEJueUFlT2ktN3BrOUEyc3g4ZG5xM0lxTUhxVFhZeXdGYTJJVnZJOVFXbC1GV21JVkpFZVBpc0EzMXgzZHdYT3Rhb00?oc=5",
+      "summary": "경기대 동문·총학 대표단 \"이사장이 부동산 개발 대가로 경제적 지원 받아\" 교육플러스",
+      "source": "교육플러스",
+      "published_at": "2026-12-01T09:17:15+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "95cdd8ab9703ab002557",
+      "category": "기타",
+      "collected_at": "2026-12-02T09:57:02.805297+00:00"
+    },
+    {
+      "title": "국립한밭대, 2027학년도 학생자치기구 새 회장단 임명 - 충청매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRy1wWTVnZ3NmdHFOTkRiclFpYlpmam10V1VkMHc2SFFCZE5hdktaRWw3eXBCeE1NcnY2T2tWUDVNSFdOUXhmNTJ0cEQ1eXNjdE9jTkNEcTNfU1NCNXUxaG01cVk2ajNRVVE?oc=5",
+      "summary": "국립한밭대, 2027학년도 학생자치기구 새 회장단 임명 충청매일",
+      "source": "충청매일",
+      "published_at": "2026-12-01T08:10:07+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "1cbdb733b0c5e079b7bf",
+      "category": "의결·자치",
+      "collected_at": "2026-12-02T09:57:04.334408+00:00"
+    },
+    {
+      "title": "국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여 - 경충일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83ekU5ZlZ6a3BYMlYxeXQ2LUlHOW1hU1pFME92NnE3dnJQVEYxRWlsNG1GSk5vQ0JaVWxDQ0ZnNGlkWGxhRjAwNDJMMm4wXzRUSElWR1VGR0w?oc=5",
+      "summary": "국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여 경충일보",
+      "source": "경충일보",
+      "published_at": "2026-12-01T07:22:26+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "e42abce885ff98f87329",
+      "category": "의결·자치",
+      "collected_at": "2026-12-02T09:57:04.334392+00:00"
+    },
+    {
+      "title": "국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여 - 투데이플러스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16VDFrOXFaUnV3WUFGVGotM2ZxUkpMNVhaTjZoN0VmTmtZYzdub3B4dGJ2b2NhMFB0aHNiekpTX29feVNXMTE3Y0c0Tkp4Rkh5cFc5WGZEV0xhNjZXVkU0bllaSENpRm9x?oc=5",
+      "summary": "국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여 투데이플러스",
+      "source": "투데이플러스",
+      "published_at": "2026-12-01T07:03:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "979371199642cc17caba",
+      "category": "의결·자치",
+      "collected_at": "2026-12-02T09:57:02.805647+00:00"
+    },
     {
       "title": "[뉴스] [보도] – 제59대 총학생회 선거운동본부 anKHor 당선 - 경희대학교 미디어센터",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83RzBGTktDbUFteTh0b2lhNXFlLWJZVTcyVm95Vl9VcWp3czhsSHAxWWZTb1dCTEl4b1dpTEVyTml6bTJ0OHdNcm1ub3hXdFAxckJFd29pSkFIaW4tc2RvNTVPQXNkTU1Oam1kUnBFODQ3VzQ?oc=5",
@@ -269,6 +410,18 @@
       "collected_at": "2026-11-30T05:40:14.964936+00:00"
     },
     {
+      "title": "[보도] 2027 학생회장단 선거 … 총학 ‘도화’ 당선 - 한림학보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tOWtkTjhfdnNUaExEaXNNNjI0R0JOMDA1ZG9SSUJMei00b1dUMUpLUEphN2tFdkFfRUFjdnFFdWRkTWQ4cE5OSXNLVjNQS1hFYW0zTFRUb2ktOENsbVBvb2R1ejgyYmN3RzJJ?oc=5",
+      "summary": "[보도] 2027 학생회장단 선거 … 총학 ‘도화’ 당선 한림학보",
+      "source": "한림학보",
+      "published_at": "2026-11-29T15:00:35+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "5fee485b3cd011f9bdc0",
+      "category": "선거·조직",
+      "collected_at": "2026-12-02T09:57:05.905743+00:00"
+    },
+    {
       "title": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? - 연세춘추",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hcEtTMUtRQ19TQW5yOVRHLUllQ0NGblhGQlE5VnFwWjRNdHlZQzVGZklBSmVra3BKUUNSNTFCWjdxRFVZY21MeGVUOWhoYXozWlA0RDNjSGFMR0pYU0NjYmM0b01NLVdERm1lZXJyTQ?oc=5",
       "summary": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? 연세춘추",
@@ -435,6 +588,18 @@
       "id": "61631f05692133185c9b",
       "category": "기타",
       "collected_at": "2026-11-26T20:47:58.874357+00:00"
+    },
+    {
+      "title": "경남대 2027학년도 총학생회장 선거, 이석민·서혜원 학생 당선 - 펜앤마이크",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tWkkwYVlmQTE4dHdFQUJPSkpjUFZVMERhOXBIOTFVWVN3el96d3pSYWhhWnZ4UTZrblBsZjY4anJJc0pzSHhIOUU2aUdydG5CZjI5WjNNNEoxM0ZVdkNSSksyOFQ4SjREZjlB0gFvQVVfeXFMTmRTYVJKX2lVaDJCcWdUcHBmYV9leTBTNVJTR09kc0tWMjA1Q1VUdDZ5SWoyQmxKT0wxR1JKVFpBQzVISkkyeEY2d09RbEd6NS1YY2pRS05ZdlJWMXpMSU5jdEpTVHNCdUI1UlJLZVQ0?oc=5",
+      "summary": "경남대 2027학년도 총학생회장 선거, 이석민·서혜원 학생 당선 펜앤마이크",
+      "source": "펜앤마이크",
+      "published_at": "2026-11-26T06:24:45+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "37043e7bdbaccbd59c16",
+      "category": "선거·조직",
+      "collected_at": "2026-12-02T09:57:05.905867+00:00"
     },
     {
       "title": "3년 만에 출범하는 경북대 총학생회...첫 주요현안 ‘서울대 10개 만들기’ - 경북구미신문",
@@ -16079,172 +16244,6 @@
       "id": "5e8d03f78e822bb5bb82",
       "category": "복지·문화",
       "collected_at": "2026-09-20T02:51:36.096732+00:00"
-    },
-    {
-      "title": "2026 한밭대 학생자치, 새 얼굴들이 캠퍼스를 다시 움직인다 - 충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmRzb201d21YVGVnZjNqNU5Kek5CcGZNSV9JSXlhcjJ2ejc4bjY5MzB5Skd4RDVVWDlwS0RhY29TSlBsZnZnZTdoanNfWmN5SzRvaEN5aVNTbmNSdVNDcWxqT3dQeHdLSWNKc1RBcVE?oc=5",
-      "summary": "2026 한밭대 학생자치, 새 얼굴들이 캠퍼스를 다시 움직인다 충청일보",
-      "source": "충청일보",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "id": "bec8ced03a5858f7ef24",
-      "category": "의결·자치",
-      "collected_at": "2026-08-01T17:27:22.099798+00:00"
-    },
-    {
-      "title": "국립한밭대 ‘2026학년도 학생자치기구 회장단 임명장 수여식’ 개최 - newsfun.kr",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHeWlDYW1nbmxzSXcxNlEwTjhOSG56Ynp5WTBPWXZxbWYxSUdyaC14cGxKTGRFakxsVHR3VkhlZGNjZkNpbkZ1TldJMDRjeWt6Q05YcDRBNGlSam5DLUJJem9yU3c0WmRia2w5Q2NFc3ExUQ?oc=5",
-      "summary": "국립한밭대 ‘2026학년도 학생자치기구 회장단 임명장 수여식’ 개최 newsfun.kr",
-      "source": "newsfun.kr",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "id": "682540708e2a8182636d",
-      "category": "의결·자치",
-      "collected_at": "2026-08-01T17:27:22.099942+00:00"
-    },
-    {
-      "title": "국립한밭대 ‘2026학년도 학생자치기구 회장단 임명장 수여식’ 개최 - todayplusnews.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHeWlDYW1nbmxzSXcxNlEwTjhOSG56Ynp5WTBPWXZxbWYxSUdyaC14cGxKTGRFakxsVHR3VkhlZGNjZkNpbkZ1TldJMDRjeWt6Q05YcDRBNGlSam5DLUJJem9yU3c0WmRia2w5Q2NFc3ExUQ?oc=5",
-      "summary": "국립한밭대 ‘2026학년도 학생자치기구 회장단 임명장 수여식’ 개최 todayplusnews.com",
-      "source": "todayplusnews.com",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "f800a11c00c7bc681636",
-      "category": "의결·자치",
-      "collected_at": "2026-08-02T07:55:07.962797+00:00"
-    },
-    {
-      "title": "2026 한밭대 학생자치, 새 얼굴들이 캠퍼스를 다시 움직인다 - ccdailynews.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmRzb201d21YVGVnZjNqNU5Kek5CcGZNSV9JSXlhcjJ2ejc4bjY5MzB5Skd4RDVVWDlwS0RhY29TSlBsZnZnZTdoanNfWmN5SzRvaEN5aVNTbmNSdVNDcWxqT3dQeHdLSWNKc1RBcVE?oc=5",
-      "summary": "2026 한밭대 학생자치, 새 얼굴들이 캠퍼스를 다시 움직인다 ccdailynews.com",
-      "source": "ccdailynews.com",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "5b5c740f481e77d0bc28",
-      "category": "의결·자치",
-      "collected_at": "2026-08-04T18:13:20.971901+00:00"
-    },
-    {
-      "title": "강원대 삼척 연합 학생자치단체, 수시모집 면접 수험생 대상 따뜻한 응원 행사 펼쳐 - 베리타스알파",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00eWFaRjkzcXF6SkdSX0FELTFXVTZ3SnZBTTBVZ1BhUjhxY3NIdVI1ckFwV1MyaXNPT040ZDRHQ0lCREROcE9scDhwb1pCUU1TWkk2SFhGaGhZeTJKVWRRVnFRODZzanRxTFpSMA?oc=5",
-      "summary": "강원대 삼척 연합 학생자치단체, 수시모집 면접 수험생 대상 따뜻한 응원 행사 펼쳐 베리타스알파",
-      "source": "베리타스알파",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "70b3d7a39ac2b419b92b",
-      "category": "의결·자치",
-      "collected_at": "2026-08-23T12:26:13.992581+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - news.nate.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZa1I1QjBUSGo1TTViTXNwV0ZPb0h2bXdleG8zQTM1UXpHN2VlLWZyVFgtVEJHdld2cXhFUmJIa1pPay16LThPU3VXNGZzYmtnVEFSVE0tY1A0d3plWmlncg?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 news.nate.com",
-      "source": "news.nate.com",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "68e98470b4b252f8b3cc",
-      "category": "의결·자치",
-      "collected_at": "2026-09-05T02:26:43.900487+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - 네이트",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZa1I1QjBUSGo1TTViTXNwV0ZPb0h2bXdleG8zQTM1UXpHN2VlLWZyVFgtVEJHdld2cXhFUmJIa1pPay16LThPU3VXNGZzYmtnVEFSVE0tY1A0d3plWmlncg?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 네이트",
-      "source": "네이트",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "2954cb65d2d8daa3dce2",
-      "category": "의결·자치",
-      "collected_at": "2026-09-05T14:22:36.643714+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - Nate News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZa1I1QjBUSGo1TTViTXNwV0ZPb0h2bXdleG8zQTM1UXpHN2VlLWZyVFgtVEJHdld2cXhFUmJIa1pPay16LThPU3VXNGZzYmtnVEFSVE0tY1A0d3plWmlncg?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 Nate News",
-      "source": "Nate News",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "14824606bd62e62a7b61",
-      "category": "의결·자치",
-      "collected_at": "2026-09-06T02:22:55.722581+00:00"
-    },
-    {
-      "title": "강원대 삼척 연합 학생자치단체, 수시모집 면접 수험생 대상 따뜻한 응원 행사 펼쳐 - veritas-a.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00eWFaRjkzcXF6SkdSX0FELTFXVTZ3SnZBTTBVZ1BhUjhxY3NIdVI1ckFwV1MyaXNPT040ZDRHQ0lCREROcE9scDhwb1pCUU1TWkk2SFhGaGhZeTJKVWRRVnFRODZzanRxTFpSMA?oc=5",
-      "summary": "강원대 삼척 연합 학생자치단체, 수시모집 면접 수험생 대상 따뜻한 응원 행사 펼쳐 veritas-a.com",
-      "source": "veritas-a.com",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "b5c9120cd2c05f329892",
-      "category": "의결·자치",
-      "collected_at": "2026-09-07T17:01:24.216365+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - 교수신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GUWZCQ0dmdWdMXzd0ZHVuSmhwWnZRRmRYVmw2UGcxUEtIOHVoYUxMTk1MRlNsMkd6dkJ4QzNnalE2OG9hWG1zYlQ0S2xTR3dJYUFXMXYtMG9WNVRCemVleE40eWM2bGs?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 교수신문",
-      "source": "교수신문",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "a7ca49107fb9bcaf031f",
-      "category": "의결·자치",
-      "collected_at": "2026-09-12T14:48:29.365129+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - kyosu.net",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GUWZCQ0dmdWdMXzd0ZHVuSmhwWnZRRmRYVmw2UGcxUEtIOHVoYUxMTk1MRlNsMkd6dkJ4QzNnalE2OG9hWG1zYlQ0S2xTR3dJYUFXMXYtMG9WNVRCemVleE40eWM2bGs?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 kyosu.net",
-      "source": "kyosu.net",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "b87b3c2f5480f9a0dd19",
-      "category": "의결·자치",
-      "collected_at": "2026-09-13T15:26:32.723494+00:00"
-    },
-    {
-      "title": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - 대학저널",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nZGVtbjZuMG9SaVEzMHBFNW4zSnVlcDYzS2ZiNVhoNjNodXJoNkpydk1HUDBaTmxsQTBWa2h1WGhCa2Y2dW0ydlhsMlZXM3B0ZmVaSzc0NF9Id19uN1HSAWpBVV95cUxPc0FQVGlhQzJfSHZqWUdqQ2NoZWZmaFg3MDV6RFZrU1NsZkptc2poYUota3ZSZ3Q5bEtMdHVPOGNpWFA0X2Vsa0Mwd3lyWnVHVHYxYjRXTlZjeDl1aThlSVJJUXZ4bU9DQXlB?oc=5",
-      "summary": "국립한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 대학저널",
-      "source": "대학저널",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "f87a796a567d82550089",
-      "category": "의결·자치",
-      "collected_at": "2026-10-07T18:16:03.592939+00:00"
-    },
-    {
-      "title": "7개 기구 ‘선거 무산’ 속 2026학년도 학생자치기구 선거공청회 개최 - 서울시립대신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yOVI4QTRucjAtUElZLXI4QlZ4c3J5TUx4bUZTREVJVE5iSG45V3RoUEp1aUtDQmN6LXFQMHlWc2tmYTZjNXZyOVNYZ0gyX0daOEw2d01nc2JKSDVSM0liOWVIUlRBVmVU?oc=5",
-      "summary": "7개 기구 ‘선거 무산’ 속 2026학년도 학생자치기구 선거공청회 개최 서울시립대신문",
-      "source": "서울시립대신문",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "b4cd833744d581e8538b",
-      "category": "선거·조직",
-      "collected_at": "2026-10-27T17:12:41.718492+00:00"
-    },
-    {
-      "title": "한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 - 충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RbU5iN3Q2bTVKd3VxZ2lvd2JUU2xjdmc3MzhUTmZSLXpLdFVsZVp1VFBLUFVaS3UzNF9CUGsybmJDcEd4WDBKalNXWkpNYUFhbDQtRE5xZDNVLWFjTThzYnhBRjhGNVZHcU5mTQ?oc=5",
-      "summary": "한밭대, 2026학년도 학생자치기구 회장단 임명장 수여 충청뉴스",
-      "source": "충청뉴스",
-      "published_at": "2025-12-02T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "4e432e55c19507fe662d",
-      "category": "의결·자치",
-      "collected_at": "2026-11-22T04:34:25.915535+00:00"
     }
   ]
 }
