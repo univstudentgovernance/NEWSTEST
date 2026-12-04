@@ -1,18 +1,33 @@
 {
-  "updated_at": "2026-12-03T23:19:32.912310+09:00",
-  "item_count": 1380,
+  "updated_at": "2026-12-04T21:27:42.207904+09:00",
+  "item_count": 1382,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [
+  "failures": [],
+  "items": [
     {
-      "query": "대학 등록금 총학생회 OR 등록금심의위원회",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "title": "전남대 제55대 총학생회 ‘그린’, '3천원의 점심밥' 남은 모금액 전액 기부 - 전남대학교 미디어포털",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVREWkVHN19WQ1JXXzZBS2RHSTRvQy1MMmpXU19STWhBMjFYU2lKSUhfXzVzMzQycENWNkJSRWhpeEE5U2VGbnRZMzhVR0VERFVLTjFtdWtTbjNmVnJzanNMdUtHSl9Kd0ZsMFNkUkstOUpydmsxaXBud3dJQ2lFWkdmWHdSTVY1eDhpd3JiTzBhcjYxQ3NLcVRn?oc=5",
+      "summary": "전남대 제55대 총학생회 ‘그린’, '3천원의 점심밥' 남은 모금액 전액 기부 전남대학교 미디어포털",
+      "source": "전남대학교 미디어포털",
+      "published_at": "2026-12-04T06:50:00+00:00",
+      "matched_query": "대학 총학생회 축제 OR 복지 OR 공약",
+      "feed": "Google News RSS",
+      "id": "064d2529796e7342106e",
+      "category": "기타",
+      "collected_at": "2026-12-04T12:27:17.513951+00:00"
     },
     {
-      "source": "동아일보",
-      "error": "RemoteDisconnected: Remote end closed connection without response"
-    }
-  ],
-  "items": [
+      "title": "상지대 총학생회장 박은택·부회장 이원용 '당선'…찬성 83.69% - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hbGhhVDVhWWFiN0Zlb1g2bV9EeEVpRmwxOG1FX2NacVF1bEUycGZtMjVHRENIUlJtTE5Yb281cGRiUktndlAtaDRrMDJtZDlCQ0Nfckh1RFVmME9vWHVfQXY4V29QOFhxdzNpQ3BB?oc=5",
+      "summary": "상지대 총학생회장 박은택·부회장 이원용 '당선'…찬성 83.69% 국제뉴스",
+      "source": "국제뉴스",
+      "published_at": "2026-12-03T14:24:37+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "f170e699b6d5dcc9037f",
+      "category": "선거·조직",
+      "collected_at": "2026-12-04T12:27:09.778271+00:00"
+    },
     {
       "title": "부후보 없어 대학원 총학 선거 연기 - 채널PNU",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWVhzWDgxaU5CbkhVdHFnZ3RGMjVfY2kySXV6Q3dYcHJ3Q0VRWjlWOVZVVThPVnhsV3RXOVVlSE1yXzdGaENVNW1wVUpuMHh6ZXhsSFVJV2NtZU9NTmxNMm9lcy1zM2U0aTBCX1FGS1VfaUgtSFHSAXZBVV95cUxQb1lYc1g4MWlOQm5IVXRxZ2d0RjI1X2NpMkl1ekN3WHByd0NFUVo5VjlWVVU4T1Z4bFd0VzlVZUhNcl83RmhDVTVtcFVKbjB4emV4bEhVSVdjbWVPTU5sTTJvZXMtczNlNGkwQl9RRktVX2lILUhR?oc=5",
