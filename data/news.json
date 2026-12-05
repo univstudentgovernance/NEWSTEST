@@ -1,46 +1,21 @@
 {
-  "updated_at": "2026-12-05T14:40:02.243699+09:00",
-  "item_count": 1382,
+  "updated_at": "2026-12-06T04:45:24.136627+09:00",
+  "item_count": 1387,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [
-    {
-      "query": "총학생회 OR 총학",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 학생자치",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 등록금 총학생회 OR 등록금심의위원회",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 학생총회 OR 전체학생대표자회의",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 총학생회 축제 OR 복지 OR 공약",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 학생회비 OR 자치비 OR 회계감사",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "query": "대학 총학생회 인권 OR 학내갈등 OR 징계",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "동아일보",
-      "error": "TimeoutError: The read operation timed out"
-    }
-  ],
+  "failures": [],
   "items": [
+    {
+      "title": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 / 안동MBC - 안동MBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSHFGeVZqT3RGWURvREVLdHk1d2g3MHdZVzVyQWFwalFkTlZEcHhUemdGRFplME9WTVZKQjNLS2lkU21wVEJXaUFZWWJIdXdST0hEbXhadlZUTUNaZ2tVOEJJa1Q2aldZd09uNGxNTTNlUQ?oc=5",
+      "summary": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 / 안동MBC 안동MBC",
+      "source": "안동MBC",
+      "published_at": "2026-12-04T14:38:28+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "3f085b1c31f0b9fe2b57",
+      "category": "기타",
+      "collected_at": "2026-12-05T19:44:57.527665+00:00"
+    },
     {
       "title": "전남대 제55대 총학생회 ‘그린’, '3천원의 점심밥' 남은 모금액 전액 기부 - 전남대학교 미디어포털",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVREWkVHN19WQ1JXXzZBS2RHSTRvQy1MMmpXU19STWhBMjFYU2lKSUhfXzVzMzQycENWNkJSRWhpeEE5U2VGbnRZMzhVR0VERFVLTjFtdWtTbjNmVnJzanNMdUtHSl9Kd0ZsMFNkUkstOUpydmsxaXBud3dJQ2lFWkdmWHdSTVY1eDhpd3JiTzBhcjYxQ3NLcVRn?oc=5",
@@ -162,6 +137,18 @@
       "collected_at": "2026-12-03T14:19:08.352948+00:00"
     },
     {
+      "title": "제46대 총학생회 선거 공청회 진행···소통·복지 등 4대 분야 공약 검증 - 아주대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nMnh1aTlPdVkteHowblZER25DY1RXY3FQWE1EVUtWdXd5WXlKVGw5c256c25JRE50eE1rSlVMaWVCSUtBVy1yUXMycmdueUY0ZHhDZWxXeG9xOUFENTdKMWVPa1ZQN1pIVkE?oc=5",
+      "summary": "제46대 총학생회 선거 공청회 진행···소통·복지 등 4대 분야 공약 검증 아주대학보",
+      "source": "아주대학보",
+      "published_at": "2026-12-02T08:01:02+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "053498b51a01ef3d240d",
+      "category": "복지·문화",
+      "collected_at": "2026-12-05T19:44:57.527806+00:00"
+    },
+    {
       "title": "경북대 총학 ‘서울대 10개’ 재도전·청년 정착 위한 대구시 협의체 건의 - 서울신문",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HaktTVmRJMmtkcFlwblNtWDNKQ3ZBMVE5cEhaRy1WMjNudVZKdEdoX0E2VElaSTd4bUdwZFU3UkFsR2ZQN0F6WTVjYzhrZWlwNUhrM1ljdVVhSlpLbHltS0F4NWRETjBkRlU4bmJSYw?oc=5",
       "summary": "경북대 총학 ‘서울대 10개’ 재도전·청년 정착 위한 대구시 협의체 건의 서울신문",
@@ -196,6 +183,18 @@
       "id": "5e6d4b77950a638cf5c6",
       "category": "기타",
       "collected_at": "2026-12-02T09:57:02.805164+00:00"
+    },
+    {
+      "title": "총학 당선 ‘아홉’ 만나다… 등록금 대응 및 주차 환경 개선 약속해 - 아주대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcm5aU3FBT3V5d21GbXZOSFdpZFpwdTZfNlB0d3lVREUwVml1V2dnQ0lVbzFnV3FIQ1N6R3VlSVVzcHZESm4wWk9BS0NIRS1QNVYwaTFGbjJVRnVyWlNlMDF6a2tEbG1Jd2c?oc=5",
+      "summary": "총학 당선 ‘아홉’ 만나다… 등록금 대응 및 주차 환경 개선 약속해 아주대학보",
+      "source": "아주대학보",
+      "published_at": "2026-12-01T14:56:07+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "3b5f3e91506d13b41e6f",
+      "category": "선거·조직",
+      "collected_at": "2026-12-05T19:44:57.527589+00:00"
     },
     {
       "title": "​​​​​​​국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여 - 뉴스밴드",
@@ -9196,6 +9195,18 @@
       "collected_at": "2026-10-12T03:46:00.913656+00:00"
     },
     {
+      "title": "전국 대학총학, 이번엔 중앙선관위 항의 방문…대학가 집단행동 확대 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02WU9PNl92MU55WkUzR0dOaUhiMDRDa3hmRlFrOVdDdHpTLXltQVN5M09zdHZrLTM4bXJMNG9yUy05cnR5bUpvcERES3lQNGRzZm5FWUFzejZJczJHbGE3NnIzcG9QWFN3QktF0gFwQVVfeXFMTXVWXzM0d1BValBRalBNVV9KeUphM0hib1dhRWtXUFFISVJxamV3U1RHNHd2Q3pMVnNRWGx5V01RMEQ5ZDlQVEdmdVo3ZHBBS2VzdHJiS09kQmlDQzdzX3EyTklDa1AtVGF1c2lxRkI0eQ?oc=5",
+      "summary": "전국 대학총학, 이번엔 중앙선관위 항의 방문…대학가 집단행동 확대 머니투데이",
+      "source": "머니투데이",
+      "published_at": "2026-06-17T07:00:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "75e972ca2f4a184a60f6",
+      "category": "기타",
+      "collected_at": "2026-12-05T19:45:00.803298+00:00"
+    },
+    {
       "title": "전국 대학 전·현직 총학생회장, 투표지 부족 사태 간담회 - 서울일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83SzNsMnRUTGZfQWlBWDhnaWtaUm9HMUNJWVVSTjViMGxDdmd3ZGtZQW91ajNBNzEtSDVtZlpucVQtZ25hV0xjZC1TTklGbnQ1aU1Ua09xejEtMjdSeFZmckhza1BfQ3lMV0hr0gFvQVVfeXFMUFp6Tjk4bEI1SXZWRmh2NWFDSnJ6aTJITlM2STBJQVN2QTZCVmNuUlp2Z0sxX3ZsLWhodmE3d0VMcjNoTVR0VGR2b0Jlc1hQX0ZHOHhCeEE0MDYwRW1RdWNkNUVueWd5bmRGTjNzVDRV?oc=5",
       "summary": "전국 대학 전·현직 총학생회장, 투표지 부족 사태 간담회 서울일보",
@@ -12691,6 +12702,18 @@
       "collected_at": "2026-11-27T06:11:44.056127+00:00"
     },
     {
+      "title": "학관 증축으로 학생 자치 공간 넓어지고 예뻐지나? - 서울대저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jLWVDdG11ZmhUbFBHNGR4Q3VZNlZTVENCZkRMYUxBRkpWMHYzdXhoMEJHRHZBMkJxNUp1Qkc1TjBJeTVfNjhFS3pWcC04REV6UzBGNWtncDl5MjUtaG9mQThtbWc?oc=5",
+      "summary": "학관 증축으로 학생 자치 공간 넓어지고 예뻐지나? 서울대저널",
+      "source": "서울대저널",
+      "published_at": "2026-05-08T03:52:09+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "9860b34ee790aec3c224",
+      "category": "기타",
+      "collected_at": "2026-12-05T19:44:59.157024+00:00"
+    },
+    {
       "title": "[뉴스] 문과대학 감사위원회 발족… 학생회비 사적 운용 조사 - 경희대학교 미디어센터",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40b1ZFYkphUEctcGw3SlQyTWhMQkNXTXJxWGRIVzFJWXNuQ0JLOTV1NlRXc0JzbTd3MWNkY3B3bFRVZ2dXbW5Ub1h0eHR6WTNmeWY5VWVNWkRPZGJETlNsWTJzNDgtMmtYNGl5LWpHTTJqaTN4clE?oc=5",
       "summary": "[뉴스] 문과대학 감사위원회 발족… 학생회비 사적 운용 조사 경희대학교 미디어센터",
@@ -15049,6 +15072,18 @@
       "collected_at": "2026-10-17T14:47:30.254780+00:00"
     },
     {
+      "title": "전주교육대학교, 학생자치기구 및 학과운영위원 대상 맞춤형 성희롱·성폭력 예방교육 실시 - 투데이안",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iVkpCSDAtVGFfaHlYVEUwZVhpQnY2SFJIRzAzUndjVDZwclhsLWszY2RWVE5ERkRVUldKaG1yeHlKd0tLOWNtWjUxN2Y2aWt3Mmhjc2FsWTRtTVV1UU8xR3E2dzJmWFhuWGc?oc=5",
+      "summary": "전주교육대학교, 학생자치기구 및 학과운영위원 대상 맞춤형 성희롱·성폭력 예방교육 실시 투데이안",
+      "source": "투데이안",
+      "published_at": "2026-02-02T08:00:00+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "927015215515a9f2dbc1",
+      "category": "의결·자치",
+      "collected_at": "2026-12-05T19:44:59.157086+00:00"
+    },
+    {
       "title": "사립대 등록금 인상이 ‘뉴 노멀’… ‘깜깜이 등심위’ 개선 과제로 - 국민일보",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvOUlhYkNVc2w0OWtqTnFBSFVnbmxrdTRaaUV6Z1FmbGQwM3llVUJMcm9vdloxWWpDTVA0MjhYSlVoVEtCT3cwd0d3eV9LTG5mUUhqZk9ZaGpITzl6YmtLMHdBaXVYMknSAWxBVV95cUxQZFBzc2Q1RTFpanB3Mzk3Vk5YOGtzVjVqVmZOQ2YyVTlxdGtQc1NUbnZ1MU1xQldkUWcyUmszdjFTTkJVcFM2cHpnanZHb2dXWTFkeGlrWWpWOE5IcEdfWnJ2S2U2NldWMENLVjU?oc=5",
       "summary": "사립대 등록금 인상이 ‘뉴 노멀’… ‘깜깜이 등심위’ 개선 과제로 국민일보",
@@ -16381,18 +16416,6 @@
       "id": "ebbeef422f0a4db7b899",
       "category": "의결·자치",
       "collected_at": "2026-09-04T15:34:57.650928+00:00"
-    },
-    {
-      "title": "경희대서 학번 도용해 대리 투표…총학생회장 당선인 ‘당선 보류’ - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vVUZ3aDJaVDRrVG5PQ3RYdEM4RXFrbURVRzJsQ2ZnTHBQT1BTbjBwTDdicTVtdVpJUmo3ZmJzRkVMMFZab3FsOG1wNjZmMzRKeWtNOFNSSWxTZzhsRkY0SVRhMVduenZud0hkQ2stME1JUQ?oc=5",
-      "summary": "경희대서 학번 도용해 대리 투표…총학생회장 당선인 ‘당선 보류’ 한겨레",
-      "source": "한겨레",
-      "published_at": "2025-12-05T08:00:00+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "20fcda4a98ea46fb79a8",
-      "category": "선거·조직",
-      "collected_at": "2026-08-30T15:51:12.972556+00:00"
     }
   ]
 }
