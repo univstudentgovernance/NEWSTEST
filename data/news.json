@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T04:45:24.136627+09:00",
-  "item_count": 1387,
+  "updated_at": "2026-12-06T14:18:12.225234+09:00",
+  "item_count": 1389,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
@@ -10602,6 +10602,18 @@
       "collected_at": "2026-11-20T05:16:06.823057+00:00"
     },
     {
+      "title": "\"참정권 침해 규탄\"…18개 대학 총학생회 공동 시국선언 - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HYXJoSDBxVm41bDlpTS04ZzlRRUdQeXl1VHVBQkFsNHpudTVkX25kOG9wRFd0bHc0Q3RwZXJEUE55Ukw3TTFqSWN4M08zYnVLa2tWSXBzZnhOMDBwWmNVVkJsX3R4TkhDR2c?oc=5",
+      "summary": "\"참정권 침해 규탄\"…18개 대학 총학생회 공동 시국선언 news.sbs.co.kr",
+      "source": "news.sbs.co.kr",
+      "published_at": "2026-06-10T07:00:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "cade855c6c667eaaaa1c",
+      "category": "기타",
+      "collected_at": "2026-12-06T05:17:46.954372+00:00"
+    },
+    {
       "title": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 - 안동MBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14QXZkc01Ub0VPSjBuZjNwMkJoOUhhRllkbFpGVFhvYWVKYmVzcnNyWjN1NHNQVW5HZmJNckNPanZ3NFJPT1ZxdTNJa2Z6X1BXVl82U0wxZ2ZuSXI1eGRtTFVyYVZqWExQ?oc=5",
       "summary": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 안동MBC",
@@ -13134,6 +13146,18 @@
       "id": "a1997e0fbd66afdeb8c9",
       "category": "기타",
       "collected_at": "2026-10-22T02:51:12.080422+00:00"
+    },
+    {
+      "title": "\"공동체보단 스펙이 먼저\"… '학생 자치' 사라지는 광주 대학가 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMnFBZ3poLWhIeWZGRnVlSmZvOW5HZkNPZ1dWdUtWdVM2elRTeDQ3a0FHM0NTZk55ZV9UZjU1YVdBQ1doMERUckE3OWRYZWZkLWNya3A1Z3pIYktxQmVNTzVuMWVUOTZ1c2o5UXdXWQ?oc=5",
+      "summary": "\"공동체보단 스펙이 먼저\"… '학생 자치' 사라지는 광주 대학가 전남일보|진일보",
+      "source": "전남일보|진일보",
+      "published_at": "2026-04-14T07:00:00+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "58583e5c26330aa95e35",
+      "category": "기타",
+      "collected_at": "2026-12-06T05:17:45.336449+00:00"
     },
     {
       "title": "\"공동체보단 스펙이 먼저\"… '학생 자치' 사라지는 광주 대학가 - v.daum.net",
