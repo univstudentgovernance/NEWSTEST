@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-06T14:18:12.225234+09:00",
-  "item_count": 1389,
+  "updated_at": "2026-12-07T04:45:57.263992+09:00",
+  "item_count": 1390,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "“해결 더딘 문제도 끝까지 다루는 총학생회 될 것” - 경희대학교 미디어센터",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pYzBoX21zUFdJLTJJelFIQXAwaDFiN2ZSRkwwQzlRblpxMWd5bEFqRnNiMGZaVHdsdWhSLWZ3V0pwSWd0a1dUR1RqQk9jODFrS2E4aTJBaGtOMjRfYWhJc1JYcTJ4LXE0SmNCdnkwTjUtMVRWUFE?oc=5",
+      "summary": "“해결 더딘 문제도 끝까지 다루는 총학생회 될 것” 경희대학교 미디어센터",
+      "source": "경희대학교 미디어센터",
+      "published_at": "2026-12-06T14:09:26+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "b14c344df36a45d4ecfa",
+      "category": "기타",
+      "collected_at": "2026-12-06T19:45:24.050338+00:00"
+    },
     {
       "title": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 / 안동MBC - 안동MBC",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSHFGeVZqT3RGWURvREVLdHk1d2g3MHdZVzVyQWFwalFkTlZEcHhUemdGRFplME9WTVZKQjNLS2lkU21wVEJXaUFZWWJIdXdST0hEbXhadlZUTUNaZ2tVOEJJa1Q2aldZd09uNGxNTTNlUQ?oc=5",
