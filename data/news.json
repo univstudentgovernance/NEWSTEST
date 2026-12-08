@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-08T10:05:10.469654+09:00",
-  "item_count": 1403,
+  "updated_at": "2026-12-09T07:55:57.042096+09:00",
+  "item_count": 1405,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "조폭이 총학생회장…매년 학생회비 4천만원 빼돌려 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wdGdKbkVkdWNBRVprSHNhZ2Rpd3M0Umc5RWd6SHVIWkFqb1lQaEtyalVoalNUd25RWEtkMmI1VlB1d1RLdXJ4VTNOZC1GaEpZSUJ3NQ?oc=5",
+      "summary": "조폭이 총학생회장…매년 학생회비 4천만원 빼돌려 JTBC",
+      "source": "JTBC",
+      "published_at": "2026-12-07T21:44:12+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "ed3380747b4b1951a47d",
+      "category": "재정·감사",
+      "collected_at": "2026-12-08T22:55:23.791858+00:00"
+    },
     {
       "title": "상지대 제41대 총학생회장에 박은택 당선…찬성 83.69% - 강원신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jcDEzeG0wbDN1Zmx5SlEtYjJXdTd6dVRrSUpBVEE3bnR2MjUwRjUtV0lxeGV1ZXJNMzdEZUVFU1JKLWtPSXZLQUc0UlctZUZxckVPdW90WXU0VDJNNGI3ZVZ6MjFoam5H?oc=5",
@@ -243,6 +255,18 @@
       "id": "f170e699b6d5dcc9037f",
       "category": "선거·조직",
       "collected_at": "2026-12-04T12:27:09.778271+00:00"
+    },
+    {
+      "title": "상지대 총학생회장 박은택·부회장 이원용 '당선'…찬성 83.69% - gukjenews.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hbGhhVDVhWWFiN0Zlb1g2bV9EeEVpRmwxOG1FX2NacVF1bEUycGZtMjVHRENIUlJtTE5Yb281cGRiUktndlAtaDRrMDJtZDlCQ0Nfckh1RFVmME9vWHVfQXY4V29QOFhxdzNpQ3BB?oc=5",
+      "summary": "상지대 총학생회장 박은택·부회장 이원용 '당선'…찬성 83.69% gukjenews.com",
+      "source": "gukjenews.com",
+      "published_at": "2026-12-03T14:24:37+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "5287ee52f1cab3be99bc",
+      "category": "선거·조직",
+      "collected_at": "2026-12-08T22:55:23.792407+00:00"
     },
     {
       "title": "부후보 없어 대학원 총학 선거 연기 - 채널PNU",
@@ -10830,6 +10854,18 @@
       "collected_at": "2026-12-06T05:17:46.954372+00:00"
     },
     {
+      "title": "주요 대학 총학생회, 오늘 6·10 민주항쟁 기념일 맞아 공동 시국선언…“선거 부실 책임 규명하라” - 미디어이슈",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43anhZcEtBbmN5YV9mdU9ZWkFYUk9LQ19pRTVyTWc2WEZyUXZLaExkQmNXMGNFR0VFVHRCWXBsX29aUm1WbzFhOA?oc=5",
+      "summary": "주요 대학 총학생회, 오늘 6·10 민주항쟁 기념일 맞아 공동 시국선언…“선거 부실 책임 규명하라” 미디어이슈",
+      "source": "미디어이슈",
+      "published_at": "2026-06-10T07:00:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "22bc6b3a8f3aafef01a0",
+      "category": "선거·조직",
+      "collected_at": "2026-12-08T22:55:27.185848+00:00"
+    },
+    {
       "title": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 - 안동MBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14QXZkc01Ub0VPSjBuZjNwMkJoOUhhRllkbFpGVFhvYWVKYmVzcnNyWjN1NHNQVW5HZmJNckNPanZ3NFJPT1ZxdTNJa2Z6X1BXVl82U0wxZ2ZuSXI1eGRtTFVyYVZqWExQ?oc=5",
       "summary": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 안동MBC",
@@ -16598,18 +16634,6 @@
       "id": "afb812cfcb3dcfa141ce",
       "category": "선거·조직",
       "collected_at": "2026-08-30T15:51:12.972672+00:00"
-    },
-    {
-      "title": "대학가 '무색·무취' 분위기 확산…\"총학생회 투표 한번도 안했다\" - v.daum.net",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Sc3pOc3FxLVZZTWhnSWc5amVGT3NLa2tZWXRkeTI1ZGdUM3IzQTZ0SmlRa0d3aEw5WFNQRkxCVjVkbHhqU2Zick9Law?oc=5",
-      "summary": "대학가 '무색·무취' 분위기 확산…\"총학생회 투표 한번도 안했다\" v.daum.net",
-      "source": "v.daum.net",
-      "published_at": "2025-12-08T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "feed": "Google News RSS",
-      "id": "5b7d2863f9bac6179bec",
-      "category": "기타",
-      "collected_at": "2026-08-22T12:25:24.287594+00:00"
     }
   ]
 }
