@@ -1,9 +1,57 @@
 {
-  "updated_at": "2026-12-07T14:42:45.590851+09:00",
-  "item_count": 1400,
+  "updated_at": "2026-12-08T10:05:10.469654+09:00",
+  "item_count": 1403,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "상지대 제41대 총학생회장에 박은택 당선…찬성 83.69% - 강원신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jcDEzeG0wbDN1Zmx5SlEtYjJXdTd6dVRrSUpBVEE3bnR2MjUwRjUtV0lxeGV1ZXJNMzdEZUVFU1JKLWtPSXZLQUc0UlctZUZxckVPdW90WXU0VDJNNGI3ZVZ6MjFoam5H?oc=5",
+      "summary": "상지대 제41대 총학생회장에 박은택 당선…찬성 83.69% 강원신문",
+      "source": "강원신문",
+      "published_at": "2026-12-07T14:15:19+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "d1692556b3a2401b5d07",
+      "category": "선거·조직",
+      "collected_at": "2026-12-08T01:04:38.483646+00:00"
+    },
+    {
+      "title": "제59대 총학생회 S:KNOW, 학우들의 선택을 성과로 잇길 - 성대신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMVAzZG11YW5Gbkd1UGUycnZRSjBUcUUyNEo2WnU0ajM3UF8wM1oxamxCeGNONW5NYWJkd1k5M0JQMXI2WHFLZEJTR1p0emc5OWR2TG4yV0hCcWtZV3FjVEZYalowVzNJ0gFoQVVfeXFMTlMxUDNkbXVhbkZuR3VQZTJydlFKMFRxRTI0SjZadTRqMzdQXzAzWjFqbEJ4Y041bk1hYmR3WTkzQlAxcjZYcUtkQlNHWnR6Zzk5ZHZMbjJXSEJxa1lXcWNURlhqWjBXM0k?oc=5",
+      "summary": "제59대 총학생회 S:KNOW, 학우들의 선택을 성과로 잇길 성대신문",
+      "source": "성대신문",
+      "published_at": "2026-12-07T08:21:40+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "e158df18277746597279",
+      "category": "기타",
+      "collected_at": "2026-12-08T01:04:38.483605+00:00"
+    },
+    {
+      "title": "가천대학교 메디컬캠퍼스 총학생회, 인천 연수3동에 라면 기탁 - 뉴스피크",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40MU80dVJLNzdMbFBiVEdzTDhCZDFyeFVEb1M2VGxjaDVVRnUzdXVjclpoVnBVSmtCaDdJQTBPczB2ZkFJOWlSMm80VjVsTS12MDRVYXlQM3Y4aTRydGhPcmNZdE84VHZs?oc=5",
+      "summary": "가천대학교 메디컬캠퍼스 총학생회, 인천 연수3동에 라면 기탁 뉴스피크",
+      "source": "뉴스피크",
+      "published_at": "2026-12-07T06:15:58+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4ec6a9f09a34e47f01a8",
+      "category": "기타",
+      "collected_at": "2026-12-08T01:04:38.483698+00:00"
+    },
+    {
+      "title": "가천대학교 메디컬캠퍼스 총학생회 연수3동에 라면 4500여 개 기탁 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uTWFPalNxTUFjcTdBUXhsSDRGZm5kSy1XSHlBdGhKQkt4YjdFdThJSGQ4QVlqZ29KM09YbEtLQzdETzFtcG9YTGZtSlpKdkN6cmFIcEY4TWMyWlZ5b2xwTUxR?oc=5",
+      "summary": "가천대학교 메디컬캠퍼스 총학생회 연수3동에 라면 4500여 개 기탁 경기신문",
+      "source": "경기신문",
+      "published_at": "2026-12-07T06:11:22+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "50d1b8310541b0657d7b",
+      "category": "기타",
+      "collected_at": "2026-12-08T01:04:38.483674+00:00"
+    },
     {
       "title": "가천대학교 메디컬캠퍼스 총학생회, 연수3동에 라면 4,500여 개 기탁 - 인천교육일보",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEaE5IbWF0SjRoUW1KbmRTU1o0LXhWOGxBNWhmUlM1dnYwMjJzaF9XY0RIVmdWQ2FoanQyZVB5bDJsZGNUdjNpYnhTUFdBMGNhY2M5bU9qc25KYmQzM3JJWEhua3VHUGEt?oc=5",
@@ -15,6 +63,18 @@
       "id": "ae57e82ae6ba9822e29b",
       "category": "기타",
       "collected_at": "2026-12-07T05:42:13.266068+00:00"
+    },
+    {
+      "title": "가천대 메디컬캠퍼스 총학생회, 연수3동에 라면 4,500여 개 기탁 - 경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSWG4xSDFhMVJ6N1pUdzQ3RUhkclhoUW8yUVRpUGhBT1NFTWJDR2d6OEo3TTlQNVViZTZQNE16bEJTV3hzMU10bVo1eEhzYndGQUFZUUpyUzRNZTlhMV9zUkU0aXBoc0kw?oc=5",
+      "summary": "가천대 메디컬캠퍼스 총학생회, 연수3동에 라면 4,500여 개 기탁 경인매일",
+      "source": "경인매일",
+      "published_at": "2026-12-07T05:05:36+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "37c52fd0078c5f0ac7ae",
+      "category": "기타",
+      "collected_at": "2026-12-08T01:04:38.483744+00:00"
     },
     {
       "title": "가천대학교 메디컬캠퍼스 총학생회, 연수3동에 라면 4,500여 개 전달 - 웹이코노미",
@@ -159,6 +219,18 @@
       "id": "064d2529796e7342106e",
       "category": "기타",
       "collected_at": "2026-12-04T12:27:17.513951+00:00"
+    },
+    {
+      "title": "상지대 제41대 총학생회장에 박은택 학생 당선 - 강원일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fal9ZRHFPMnEtRU5mbmMzaXlZQ3M2T08wZHVqVEMtNTZyZWFkMVFpXzVfS0MwR1ZVRHZYVDV4UVBHeEx0cDRYVGtGV2E0dHpxYjZVWXFMemE1dWc?oc=5",
+      "summary": "상지대 제41대 총학생회장에 박은택 학생 당선 강원일보",
+      "source": "강원일보",
+      "published_at": "2026-12-03T15:05:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "f3b64482463d74850bc8",
+      "category": "선거·조직",
+      "collected_at": "2026-12-08T01:04:38.483863+00:00"
     },
     {
       "title": "상지대 총학생회장 박은택·부회장 이원용 '당선'…찬성 83.69% - 국제뉴스",
@@ -519,6 +591,18 @@
       "id": "dcfd8849eb6d077d5b05",
       "category": "기타",
       "collected_at": "2026-12-01T00:48:23.457775+00:00"
+    },
+    {
+      "title": "전북대 총학생회 \"AI 부정행위 근절\" 결의문 채택 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iMFBxN3dIcHFSSDRQN0dhZDVlWUZnTUZYNXVxX0JQU2hGUnlQaUE3YWZpWHJVeWY0SElSNm9SWEYwVUZfM2M1YnRWcWVuOV9DU0E?oc=5",
+      "summary": "전북대 총학생회 \"AI 부정행위 근절\" 결의문 채택 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "published_at": "2026-11-30T10:24:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "fe736eab3723ba146dae",
+      "category": "기타",
+      "collected_at": "2026-12-08T01:04:38.484670+00:00"
     },
     {
       "title": "한신대 총학생회, 교육부에 ‘우즈벡 학생 집단 강제출국’ 특정감사 촉구 - 한겨레",
@@ -16526,52 +16610,6 @@
       "id": "5b7d2863f9bac6179bec",
       "category": "기타",
       "collected_at": "2026-08-22T12:25:24.287594+00:00"
-    },
-    {
-      "title": "대학가 '무색·무취' 분위기 확산…\"총학생회 투표 한번도 안했다\" - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZGctMlprLUZVQ1dzdGk4RVBSWWNGM0pOejlYTVZDRDJmbkg5dUlYOVRJZXk4UmFidHQxT29nVmo1RWRkMENVaml3ZGM1dlJhMEdibHBn?oc=5",
-      "summary": "대학가 '무색·무취' 분위기 확산…\"총학생회 투표 한번도 안했다\" 중앙일보",
-      "source": "중앙일보",
-      "published_at": "2025-12-07T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "id": "749128ea83ddf1741126",
-      "category": "기타",
-      "collected_at": "2026-08-01T17:27:26.462486+00:00"
-    },
-    {
-      "title": "총학생회장을 찾습니다 - 서울대저널",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42UlVzOVpweTVOZE8xTFVvbWZtdGhMTm5mYXVGblpWbEF6TWRLcF9GOHllWkU2aE53alV5Mk9QU0YxN3laeXJHaG1wRkNFdHMxZzEzTkg5UW83RFV2ZWF2dVFSbkRpZw?oc=5",
-      "summary": "총학생회장을 찾습니다 서울대저널",
-      "source": "서울대저널",
-      "published_at": "2025-12-07T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "id": "a2cf795758b986f233d0",
-      "category": "기타",
-      "collected_at": "2026-08-01T17:27:26.462929+00:00"
-    },
-    {
-      "title": "학생들이 꿈꾸는 학생자치는 - 중대신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvWlRYeEZXWXg0OTFrQ2x1R3N0RjdmNmlOdjd1czU5ZUdOTUxMSVlHTjNqU0JuYkpCSEZyZzRKUnc2bWZPSm5pWUJVQVlIUi1RUmxSUGdxbkczdjZPeDRnUnFaSjdQVU3SAWtBVV95cUxOWTI5dkdTdG8yS3JxTUpSckc5QjhIZ3hhcHFITjg1WmRLbWxsb2xlVDk3Z3h6VzB1TGVvSldjYjJibUFsZzQ3WHE4RG5JNzhDaG03R2J5TDBDWVBkaF9pTzRLRTNsb043YUJ4UQ?oc=5",
-      "summary": "학생들이 꿈꾸는 학생자치는 중대신문",
-      "source": "중대신문",
-      "published_at": "2025-12-07T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "191aff2f6f371df08b75",
-      "category": "의결·자치",
-      "collected_at": "2026-09-04T02:25:34.878634+00:00"
-    },
-    {
-      "title": "학생들이 꿈꾸는 학생자치는 - news.cauon.net",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvWlRYeEZXWXg0OTFrQ2x1R3N0RjdmNmlOdjd1czU5ZUdOTUxMSVlHTjNqU0JuYkpCSEZyZzRKUnc2bWZPSm5pWUJVQVlIUi1RUmxSUGdxbkczdjZPeDRnUnFaSjdQVU3SAWtBVV95cUxOWTI5dkdTdG8yS3JxTUpSckc5QjhIZ3hhcHFITjg1WmRLbWxsb2xlVDk3Z3h6VzB1TGVvSldjYjJibUFsZzQ3WHE4RG5JNzhDaG03R2J5TDBDWVBkaF9pTzRLRTNsb043YUJ4UQ?oc=5",
-      "summary": "학생들이 꿈꾸는 학생자치는 news.cauon.net",
-      "source": "news.cauon.net",
-      "published_at": "2025-12-07T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "id": "ebbeef422f0a4db7b899",
-      "category": "의결·자치",
-      "collected_at": "2026-09-04T15:34:57.650928+00:00"
     }
   ]
 }
