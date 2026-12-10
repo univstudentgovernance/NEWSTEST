@@ -1,9 +1,57 @@
 {
-  "updated_at": "2026-12-09T18:00:45.200068+09:00",
-  "item_count": 1406,
+  "updated_at": "2026-12-10T11:07:25.248449+09:00",
+  "item_count": 1410,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "세종대성고 총학생회, 학교 곳곳에서 헌신하는 교육공동체에 감사의 마음 전해 - 백제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZUFNaG5ONEpiQ2NOZWoybFlPeG5hRnFBcGFQZHlZc2RiTFAtMHNiaHVvai11cFlycGhiR214dXVsTGlGVEI5S1BvSkt2dDZWZlNaNUlJZGwwNzdZYUJfWXB1QWcxSmN1bXlwcQ?oc=5",
+      "summary": "세종대성고 총학생회, 학교 곳곳에서 헌신하는 교육공동체에 감사의 마음 전해 백제뉴스",
+      "source": "백제뉴스",
+      "published_at": "2026-12-10T00:29:27+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "45994ec7917f8debf0f6",
+      "category": "재정·감사",
+      "collected_at": "2026-12-10T02:06:53.671718+00:00"
+    },
+    {
+      "title": "위기의 학생 자치, 흔들리는 대학 공동체 | [대학의 주인은 누구인가] > VOU뉴스 - 경희대학교 미디어센터",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iS3d0ZlMzOWIwTWZVTXN0MkJPMTFEa2pKZndaMUhxcmJXelNmSVNDaGZ0WmdjbEF4S0l1T29UcUd4bWlqbC1RTld0RHR4RnVpazVhTm5EQmZaMDdKQ0Yzd1VlbVJveVBodUNPY2JVTFRCdFk?oc=5",
+      "summary": "위기의 학생 자치, 흔들리는 대학 공동체 | [대학의 주인은 누구인가] > VOU뉴스 경희대학교 미디어센터",
+      "source": "경희대학교 미디어센터",
+      "published_at": "2026-12-09T14:10:35+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "6ede322ade59599be203",
+      "category": "기타",
+      "collected_at": "2026-12-10T02:06:55.358149+00:00"
+    },
+    {
+      "title": "낮은 투표율에 출마자 부재…SKY 총학생회 모두 공석 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ubUg1TGZxeEdGUTNPZ3hWNXZMemhZTU5LM1NqWDQyRGdpc2FIWHRWOE15NnJxS0pqSmtxX0ZaT1JzcFQyV0ZpbmtHV09nWlV6OUI00gFTQVVfeXFMTm5tSDVMZnF4R0ZRM09neFY1dkx6aFlNTkszU2pYNDJEZ2lzYUhYdFY4TXk2cnFLSmpKa3FfRlpPUnNwVDJXRmlua0dXT2daVXo5QjQ?oc=5",
+      "summary": "낮은 투표율에 출마자 부재…SKY 총학생회 모두 공석 서울경제",
+      "source": "서울경제",
+      "published_at": "2026-12-09T12:22:44+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "ca8606e89343d4956f95",
+      "category": "선거·조직",
+      "collected_at": "2026-12-10T02:06:53.671794+00:00"
+    },
+    {
+      "title": "본·재선거 모두 낙선… 2027학년도 총학생회, 비상대책위원회 체제로 - 포항공대신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QXy1mTlg0VXlpbDZlQjZHcFZ3YncxRmpiVzltUHQ2RC1oQ3d0VFBxOXF2NVc5MTBQazB6TEhSQ3pCZ0NZRVBrTnJWUmVZYjRpTnZlamd1TWhEbEs2R1RoYnhCZkRQR3FDTTRoaWVR?oc=5",
+      "summary": "본·재선거 모두 낙선… 2027학년도 총학생회, 비상대책위원회 체제로 포항공대신문",
+      "source": "포항공대신문",
+      "published_at": "2026-12-09T11:59:36+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "91db01eacd8a330e87bc",
+      "category": "선거·조직",
+      "collected_at": "2026-12-10T02:06:53.671764+00:00"
+    },
     {
       "title": "2년 비대위 끝낸 경북대 정윤하 총학생회장 “학생자치 회복이 먼저” - 영남일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjemlHdEdLd1FUZlZhYnNXOHN0MlJVc3hDUi04cWlkVTdnSy1GbXN5U0pPVExBWTVpbnVCNG1Val9KeVAzUk9ZODA2YkJVczNmdlpLdzdDX292dVNoUXRaNXh0eVhnOVBkeEE?oc=5",
