@@ -1,9 +1,114 @@
 {
-  "updated_at": "2026-12-10T11:07:25.248449+09:00",
-  "item_count": 1410,
+  "updated_at": "2026-12-11T14:07:21.339575+09:00",
+  "item_count": 1421,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [],
+  "failures": [
+    {
+      "source": "한국경제",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "동아일보",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
   "items": [
+    {
+      "title": "2년 전 비상계엄 규탄했던 동아대 총학생회, 이번엔 대법원장 탄핵 규탄…‘올해의 사자성어’ 4개로 범 여권 비판 - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0waERSSU1SWGE5cnA1elg1dmV2eTQ3Ykw2QlF4WFQ5bmZnbUZqaWRqWXRTdTFiYXR6eXpJOWticzhsYlVXcGV1TDVrUEZTbEU5?oc=5",
+      "summary": "2년 전 비상계엄 규탄했던 동아대 총학생회, 이번엔 대법원장 탄핵 규탄…‘올해의 사자성어’ 4개로 범 여권 비판 문화일보",
+      "source": "문화일보",
+      "published_at": "2026-12-11T03:22:47+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "14055ec4d8f3d710e6db",
+      "category": "기타",
+      "collected_at": "2026-12-11T05:06:28.850355+00:00"
+    },
+    {
+      "title": "고려대 총학생회 비대위, 대법원장 탄핵 규탄…“국민의 총의는 탄핵소추안 어디에 있는가” - 프리진뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xT0pyajJxQkNSbVVHd2MxbnpyX254azJfVjFLdW1VZDhhVjMzVGRSVVJQSEVpZXRBZkE3bnQ2bXUwcmdDWTNaRmJ6eEhkMkIyX1hic2NyNjJTREhtWDVpUHhIYjNJOTNGeUg0MG8tRQ?oc=5",
+      "summary": "고려대 총학생회 비대위, 대법원장 탄핵 규탄…“국민의 총의는 탄핵소추안 어디에 있는가” 프리진뉴스",
+      "source": "프리진뉴스",
+      "published_at": "2026-12-11T02:57:50+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "3d589764b7a55ad9bd5c",
+      "category": "선거·조직",
+      "collected_at": "2026-12-11T05:06:28.850391+00:00"
+    },
+    {
+      "title": "동아대 총학생회, 대법원장 탄핵 규탄… “권력분립 원칙 깨졌다” - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JQ1VyRjVEd25saXBFU19IaTEyRjB1T3BlaUNsMENHX2tnTVZRdmhRS3RtQXdrMnZRYjN3VW5mQkZoelFsOWFRQ2U2WTJHelp5MWZOSGI0Q0JhNkoweW1qdXJfVGp0emYwYmc?oc=5",
+      "summary": "동아대 총학생회, 대법원장 탄핵 규탄… “권력분립 원칙 깨졌다” 천지일보",
+      "source": "천지일보",
+      "published_at": "2026-12-11T02:25:22+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "170c048f4a8d74512cc2",
+      "category": "기타",
+      "collected_at": "2026-12-11T05:06:28.850320+00:00"
+    },
+    {
+      "title": "[김진기의 판깨기] '서울대 총학생회장 출신' 김민석, 권력 정점에 올라 '대법원장 탄핵' - 펜앤마이크",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rMGJheFg0bF9wSHRmT2RMNGZuTjg2aFgzd08xTVJCam42MmREUXMtdm41LVRLUFkxM2Rab2tUSTlieW9ETEs5QWFQMV9WbHFFZVdIQkxpVHNLT3FQZkZ0YjJmcG5MTExzR1RZ0gFvQVVfeXFMT05pV0hTdnFYZkVBQmJBRFhxRXRWWHJpMkI2b2pwcUgxc21EaHNkcmJNOTVwZzdXZXNnMjVfdmNreENTS202OWhoOXdzakFtc0VCckpIM2U0b19fN3FOM1YyZEVBaXRrbG5SNGdOVk93?oc=5",
+      "summary": "[김진기의 판깨기] '서울대 총학생회장 출신' 김민석, 권력 정점에 올라 '대법원장 탄핵' 펜앤마이크",
+      "source": "펜앤마이크",
+      "published_at": "2026-12-11T02:19:13+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "7fcea64b41cf2c48c96f",
+      "category": "기타",
+      "collected_at": "2026-12-11T05:06:28.850409+00:00"
+    },
+    {
+      "title": "대학마다 총학 구성 어려워‥'팍팍한 청춘' - 울산MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iRTdJOEhxa05iSEZ6VjhuYXNvQXc2VmpZS2dOaXMzQnNqcldKYTA5ZWROaFZnMDJVdmJtTWFCZjNpQnhPV3RnZkxHY3Jadw?oc=5",
+      "summary": "대학마다 총학 구성 어려워‥'팍팍한 청춘' 울산MBC",
+      "source": "울산MBC",
+      "published_at": "2026-12-10T11:20:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "7d20d2f44e74e0bb1263",
+      "category": "기타",
+      "collected_at": "2026-12-11T05:06:28.850372+00:00"
+    },
+    {
+      "title": "세종대성고 총학생회, 교육공동체에 감사의 마음 전해 - 세종의소리",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14RlRJdzBORk9wdTFYMWR2NUd5WTZtRHVBRU9BaGV1dTJfeGdPM2pjVGFLaVVFX1huVnE1Y1VGSDhLUG5SNmNKdkd2WXRnbG9EbHpZMzVkZ2hoSmJKektXbEQ0Q1FvWVU?oc=5",
+      "summary": "세종대성고 총학생회, 교육공동체에 감사의 마음 전해 세종의소리",
+      "source": "세종의소리",
+      "published_at": "2026-12-10T05:35:50+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "d2f033b90c948c93b80d",
+      "category": "재정·감사",
+      "collected_at": "2026-12-11T05:06:28.850458+00:00"
+    },
+    {
+      "title": "세종대성고 총학생회, 학교 구성원에 감사장·선물 전달 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UUNuYjRMOXlnd01RQXpuaDM3ZUJCQWVzSnVqc09xeE5GdXdGOEFnYW9WNVZQTldCcEpyZy1FaEpIbHlKNXF4SEFBUFE5aDd3OVNpWEZrNDdDZk5PSmU3LWp5TW1NR3I2Q01zNEtwbnbSAXRBVV95cUxOcHFPTkphM0ZSVXJSRHctZmZNbFFIc1hpTlNaQ2FDT3g4d1dCdTZXMnozYTZ6cWhXcjZtczNjRGJPVHctc216eU5uOFVPcEhWa0J2WUdGMEFlcUo0cEJrcjNYcUJZMXlTUjBIQzFNeFdJY3pnNQ?oc=5",
+      "summary": "세종대성고 총학생회, 학교 구성원에 감사장·선물 전달 주간한국",
+      "source": "주간한국",
+      "published_at": "2026-12-10T01:58:29+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "ef3bb1badb190eac9924",
+      "category": "재정·감사",
+      "collected_at": "2026-12-11T05:06:28.850542+00:00"
+    },
+    {
+      "title": "세종대성고 총학생회, 학교 곳곳에서 묵묵히 헌신하는 교육공동체에 감사의 마음 전해 - 도민연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0cm16LVlpUWRVSFNicXU2bkVGajZTZ2otMDRGcjRoZHpOaTU1S1RyZlltSUdhdVVfdzlKczBBVVNfblZfSktGVGhoa1UwTk53RFpUeEZzeVo3UlFBNEctYThkRmVFZndQa0E?oc=5",
+      "summary": "세종대성고 총학생회, 학교 곳곳에서 묵묵히 헌신하는 교육공동체에 감사의 마음 전해 도민연합뉴스",
+      "source": "도민연합뉴스",
+      "published_at": "2026-12-10T01:10:32+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4003d413705925a52da6",
+      "category": "재정·감사",
+      "collected_at": "2026-12-11T05:06:28.850595+00:00"
+    },
     {
       "title": "세종대성고 총학생회, 학교 곳곳에서 헌신하는 교육공동체에 감사의 마음 전해 - 백제뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZUFNaG5ONEpiQ2NOZWoybFlPeG5hRnFBcGFQZHlZc2RiTFAtMHNiaHVvai11cFlycGhiR214dXVsTGlGVEI5S1BvSkt2dDZWZlNaNUlJZGwwNzdZYUJfWXB1QWcxSmN1bXlwcQ?oc=5",
@@ -233,6 +338,18 @@
       "collected_at": "2026-12-07T05:42:13.266036+00:00"
     },
     {
+      "title": "전남대 제55대 총학생회 ‘그린’, '3천원의 점심밥' 남은 모금액 전액 기부 - 전남투데이",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45dFRpT0tiajhBQTF2NDdfaTFvbkdCZkdjRkhrdHdlaGVZNVhJUzB0cXZVZDhzNDJUVk1HMVJYVFBheDNBV2stZlRoWFdLbkdtel9rekZ5TF84bkFPUXIxSnNaSQ?oc=5",
+      "summary": "전남대 제55대 총학생회 ‘그린’, '3천원의 점심밥' 남은 모금액 전액 기부 전남투데이",
+      "source": "전남투데이",
+      "published_at": "2026-12-07T01:10:12+00:00",
+      "matched_query": "대학 총학생회 축제 OR 복지 OR 공약",
+      "feed": "Google News RSS",
+      "id": "b303331153d4319583d1",
+      "category": "기타",
+      "collected_at": "2026-12-11T05:06:37.020702+00:00"
+    },
+    {
       "title": "전남대, 제55대 총학생회 공약... '3천원의 점심밥' 모금 잔액 기부 - 뉴스워커",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aZGJHcmVXZjhxSHFRRUVMNEZ0TThKb18zRDNsMFloN0NQSnNVOGs0VXhnQy14ZUM5ZGhLaGFlRmdIMXFNZzhZSGNZQ1pkSlMyaS0wVFVycDVGbWtuMDNzTDQzNzlZQ0R3dFlOUDgtMnl6RlRO0gF0QVVfeXFMT1pkYkdyZVdmOHFIcVFFRUw0RnRNOEpvXzNEM2wwWWg3Q1BKc1U4azRVeGdDLXhlQzlkaEtoYWVGZ0gxcU1nOFlIY1lDWmRKUzJpLTBUVXJwNUZta24wM3NMNDM3OVlDRHd0WU5QOC0yeXpGVE4?oc=5",
       "summary": "전남대, 제55대 총학생회 공약... '3천원의 점심밥' 모금 잔액 기부 뉴스워커",
@@ -267,6 +384,18 @@
       "id": "b14c344df36a45d4ecfa",
       "category": "기타",
       "collected_at": "2026-12-06T19:45:24.050338+00:00"
+    },
+    {
+      "title": "[뉴스] [보도] – 총학 선거는 바뀌었지만 ... 선관위 감시 장치 ‘제각각’ - 경희대학교 미디어센터",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95ZEdMY0FQLWx3WUdTTVBjbEVwSC1xaXFiVHBhUjdfMUxHaWFfYmdxWjI3UUtZeFJzMUxTLUl0OVd3RjVaUFBGQ3FPNzJ5cVNsa2Fxb2dCQl9pa2t1ak5jVEpGRWRaQm1FTW8yUVVub1hhVW8?oc=5",
+      "summary": "[뉴스] [보도] – 총학 선거는 바뀌었지만 ... 선관위 감시 장치 ‘제각각’ 경희대학교 미디어센터",
+      "source": "경희대학교 미디어센터",
+      "published_at": "2026-12-05T11:10:04+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "73c8624997d72935883d",
+      "category": "선거·조직",
+      "collected_at": "2026-12-11T05:06:28.850753+00:00"
     },
     {
       "title": "'투표용지 부족 사태' 지역 대학 총학생회 대책 촉구 잇따라 / 안동MBC - 안동MBC",
@@ -16201,6 +16330,18 @@
       "id": "aa13eb6e050e406dbe07",
       "category": "등록금·교육",
       "collected_at": "2026-11-25T20:56:18.635498+00:00"
+    },
+    {
+      "title": "전국 대학 총학생회, 교육부에 올해 '등록금 동결' 요구 - 동양일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzZktzZnhqRU9uMlJoRFI1MnN0NjFKMEVtcm9LVlk0LXN0T2tkMWZqbU16eXBzeWVpSFJMV0xFZk96QXp0RlZVLW5QMklfYkI3VldBSWVscVNSYmJhTGh6MFYtM0dyMEIzSXc?oc=5",
+      "summary": "전국 대학 총학생회, 교육부에 올해 '등록금 동결' 요구 동양일보",
+      "source": "동양일보",
+      "published_at": "2026-01-14T08:00:00+00:00",
+      "matched_query": "대학 등록금 총학생회 OR 등록금심의위원회",
+      "feed": "Google News RSS",
+      "id": "95de74787038f79da99d",
+      "category": "등록금·교육",
+      "collected_at": "2026-12-11T05:06:33.832828+00:00"
     },
     {
       "title": "교육장관, 전국총학생회협의회 임원진과 등록금 정책 논의 - 연합뉴스",
