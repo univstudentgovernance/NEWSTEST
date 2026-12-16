@@ -1,14 +1,165 @@
 {
-  "updated_at": "2026-12-16T14:29:00.240296+09:00",
-  "item_count": 1671,
+  "updated_at": "2026-12-17T05:40:44.966208+09:00",
+  "item_count": 1682,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [
-    {
-      "source": "한국경제",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    }
-  ],
+  "failures": [],
   "items": [
+    {
+      "title": "고려대서 조희대 탄핵 대자보 또 훼손…총학, 경찰 고발",
+      "url": "https://www.mk.co.kr/news/society/12235895",
+      "summary": "고려대학교 서울캠퍼스에서 조희대 대법원장 탄핵 관련 대자보가 또 훼손됐다. 지난 13일에 이어 사흘 만에 같은 일이 반복됐다. 16일 고려대에 따르면 이날 정경대학 인근 게시판에 ..",
+      "source": "매일경제",
+      "published_at": "2026-12-16T17:37:00+00:00",
+      "matched_query": "",
+      "feed": "매일경제",
+      "id": "b8745afdf7bfdfd8e436",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:38.052035+00:00"
+    },
+    {
+      "title": "UNIST 총학, 조희대 탄핵 반대 추가 대응 나선다 - 경상일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yTURmaHRkMDdfSWtpQ2VfX0lEclFwVVU5dHlSd3dGZHFUREJ1SVhLYXZ5djh3N2xUNzcxbjdza1lBakZJd0U4YWRSMnU0VmdpWVVLNkRRQ285MDZxVzF4TEpsaGdiVDlWc29HZQ?oc=5",
+      "summary": "UNIST 총학, 조희대 탄핵 반대 추가 대응 나선다 경상일보",
+      "source": "경상일보",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "1d5c36907cf8bab7de19",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969085+00:00"
+    },
+    {
+      "title": "“‘복붙’? 함부로 말씀 말라”…총학생회장들 반격 - 채널A",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zejhHUHhCZ3dfNTlQTmpzUE84Umd1UUk0TDAxcDZuZzF2U3UzZFZTMU4tWElLRVJGVlozVFhpdHVSQ0RLandqTVhaR0o2UFdsNW1ibmVCTVY3aHFtWnfSAWNBVV95cUxOSXlUSExuc19EQzlHNU0yVWIzSkE0cXlOYy1XQzR2VTh3SmstVXU2bEd0QmE1N1hfdFNoVHJ0eDZ3dGpoTTdCRFdvSTlPVGh0Q2pyR1o5STR6WGtMTHVkdU5oTms?oc=5",
+      "summary": "“‘복붙’? 함부로 말씀 말라”…총학생회장들 반격 채널A",
+      "source": "채널A",
+      "published_at": "2026-12-16T10:09:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "361b0330ba0baab00b16",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969029+00:00"
+    },
+    {
+      "title": "시국선언엔 “탄핵 반대” 총학생회장은 “찬성”…대표성 논란도 - 채널A",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEV0d1cE83aVAtN3VVcUlOTm1fZXgwbUhXTHlockF3UEM0cXpIWG5ialhvQi0zOWhabkM4THZWOHFCODhSUHhlQmJuUmI1U1N0MmRSZVcycC1xRm9XR1HSAWNBVV95cUxNcVM1NlpMMWFxSGZaal85a0lSdDJTT3kzTXhCcEtFbXdtX1UtV0dXbDVpdnFGTHcwUVlMR0xHZjhEWWlUSExTT2lBMmdUTURWOUpOWktOMXo2NE1ZYzZSSG9yTkE?oc=5",
+      "summary": "시국선언엔 “탄핵 반대” 총학생회장은 “찬성”…대표성 논란도 채널A",
+      "source": "채널A",
+      "published_at": "2026-12-16T10:08:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "fffa38a0773b72986d41",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-16T20:40:16.969337+00:00"
+    },
+    {
+      "title": "고려대서 조희대 탄핵 대자보 또 훼손…총학, 경찰 고발 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LbzVrekdua2NUX3o1Q2JGM0xDU0J6cEpwUVpQdHNqVFZKZzZ2bmdJNDdoVXBKaDRqdU9raUFOUGFHdlBwWlFWWGxnMDNDV2ltdlljWg?oc=5",
+      "summary": "고려대서 조희대 탄핵 대자보 또 훼손…총학, 경찰 고발 매일경제",
+      "source": "매일경제",
+      "published_at": "2026-12-16T08:37:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "33400bf7334c681b02c5",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.970518+00:00"
+    },
+    {
+      "title": "[단독] 두 고교 시국선언, '총학생회' 이어 '1학년 일동'도 가짜 - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VX19GSGo2ZXNDSVRLRzBMMWxuN2pCeE5tWlBpckJEaGhDczhDRkJJcVZRRE9wQUJnQ2NDUDJRMHJUUGlZUnFBd1hTcnZfWl9Vd21oWmt4NTc5ai1TeThLc3B4a2xrMFJTYnFMUEVXU3EyWWY1NjdV0gF0QVVfeXFMT3JYcjkyRW96aHFCSHZUdGVqSFdvOUVDQ3N5a2w4OWEyZ3lrRVhmbU1LanA0Zzc1MmJOaDRxdXE0dDdrYWNxS0Z6a181VkkxUzYxUklPWTQyYmdWYzhGMmgzLVZ0YjBNdTdXTEx6akVEWlpIb2Q?oc=5",
+      "summary": "[단독] 두 고교 시국선언, '총학생회' 이어 '1학년 일동'도 가짜 OhmyNews",
+      "source": "OhmyNews",
+      "published_at": "2026-12-16T08:11:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "07428a7cbcaa15fcc056",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969063+00:00"
+    },
+    {
+      "title": "중원대 총장-총학생회 기말고사 응원 이벤트 개최.. 국가고시 준비생도 격려 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MOFFCSXZ5S2xiVS1jdTRFUXhpYV9ZcmhUYjNkeDZXWEY3ZEV2NEt6ZFJ2d1Y5czc2YkVRa2ZjWFRBRTMyQkc0c1hPSUVMVnRDYW9XX2lmamItSzI4QU9IXzFLcVlHOVhINndwYg?oc=5",
+      "summary": "중원대 총장-총학생회 기말고사 응원 이벤트 개최.. 국가고시 준비생도 격려 베리타스알파",
+      "source": "베리타스알파",
+      "published_at": "2026-12-16T07:46:16+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "696d176f7f2f1177f05c",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969179+00:00"
+    },
+    {
+      "title": "영남대학교 총학생회 “한동훈 비롯, 어떠한 정치인도 초청한 적 없어” [자막뉴스] - 채널A",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkZmFiVnhjUGxxUWs3RUFfeGdSU1JqNVpHX0tlM0w3NFRtX3F4NWpzSlZtV3ZEdFdySVQzZmRFQjEzamFLSVA5ZU02ZUdIMlQ2Tk5uWFBpenlsUzR2Tzl2aTJkTdIBY0FVX3lxTFBkZmFiVnhjUGxxUWs3RUFfeGdSU1JqNVpHX0tlM0w3NFRtX3F4NWpzSlZtV3ZEdFdySVQzZmRFQjEzamFLSVA5ZU02ZUdIMlQ2Tk5uWFBpenlsUzR2Tzl2aTJkTQ?oc=5",
+      "summary": "영남대학교 총학생회 “한동훈 비롯, 어떠한 정치인도 초청한 적 없어” [자막뉴스] 채널A",
+      "source": "채널A",
+      "published_at": "2026-12-16T07:27:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "0a862b475564e7b9d0e0",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969372+00:00"
+    },
+    {
+      "title": "한동훈 '봉변'에 영남대 총학 \"어떠한 정치인도 부른 적 없어\" - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ieEs3dXVJUEJxNHJjSmtTd0RISE5seXlER2h0ZWlGUGlzQUc1LWtHMVFhYm1VQXRDTjJxUUxvcFZ4RUUyWFBTdlB0UQ?oc=5",
+      "summary": "한동훈 '봉변'에 영남대 총학 \"어떠한 정치인도 부른 적 없어\" 아이뉴스24",
+      "source": "아이뉴스24",
+      "published_at": "2026-12-16T06:48:40+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "8e91ed4fe6a9d1fa06dc",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969250+00:00"
+    },
+    {
+      "title": "전남대 중앙운영위는 曺 탄핵 강행 규탄, 총학생회장은 지지…엇갈리는 교내 시국선언 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02bmRsNllJVHcyUTk3M09PWDJ2YXMyQTVVYkhXTUpzRmtfZENTR2hjdEg4LVBTMncyUDBXZks4VnVLb0N4WlFsYU5hMEZQd19Dc05CZFF0Y2djSjFPdTNURHdR?oc=5",
+      "summary": "전남대 중앙운영위는 曺 탄핵 강행 규탄, 총학생회장은 지지…엇갈리는 교내 시국선언 매일신문",
+      "source": "매일신문",
+      "published_at": "2026-12-16T06:10:48+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "e9352c2904a9696ad6a5",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969286+00:00"
+    },
+    {
+      "title": "경남 대학생들도 ‘조희대 탄핵 찬성’ 시국선언…총학 반대 성명 반박 - 경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbFVvc00tamdMMEJIWnIxcFhOcnI2UHd5VGFyWEN0OTJ3OGYwRWJSY1k4TVNFNjVZUWx5czZqOXJndXdJMU05STVLejhVS2xVU0NmZk5KTnBGdVNjaWg2elFrOUlvT0JHbUE?oc=5",
+      "summary": "경남 대학생들도 ‘조희대 탄핵 찬성’ 시국선언…총학 반대 성명 반박 경남도민일보",
+      "source": "경남도민일보",
+      "published_at": "2026-12-16T06:08:11+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "263844d88dbbee100b76",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-16T20:40:16.969161+00:00"
+    },
+    {
+      "title": "한양사이버대 총학생회, ‘2026 위드 페스타’ 개최…재학생·졸업생·교수진 함께하는 화합의 장 마련 - 소셜밸류",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vWkhHSkxCNzVuR1NkWDR5V2tBejI2YTg0SVRYa0UtV0N5am9HOTlTUG83VXpreFhGOHB3Uk84cURmeHcyVDkzUVVJQTV2U3VxamhMZmNHX2ZxeHF3N0dYeXp5QdIBbEFVX3lxTE0zUmZ2REl3bFZTdllEcG10UWVJZXl0UmtIeVpLWVFIWGV6Vlk0THFVOEliX1prTDdJT3pZYnB0OE55NlNqamVCY0lIelk4SF96Qms2V0VEN2xqUmhUandWQTYxUXAxVVZ1Vjd5QQ?oc=5",
+      "summary": "한양사이버대 총학생회, ‘2026 위드 페스타’ 개최…재학생·졸업생·교수진 함께하는 화합의 장 마련 소셜밸류",
+      "source": "소셜밸류",
+      "published_at": "2026-12-16T05:41:10+00:00",
+      "matched_query": "대학 총학생회 축제 OR 복지 OR 공약",
+      "feed": "Google News RSS",
+      "id": "cc6159aef5def80b4fd7",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:24.948526+00:00"
+    },
+    {
+      "title": "UNIST 총학, 대법원장 탄핵반대 여론 확인…추가 대응 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M3lnbmpwd1ptTW5xTmloenY2b0lDZzZJQk80YVRSMU9rOTg5Z3E4QlFjbnRzUkxRUUtUZWZ5V2R2SFJ0UGtYXzV6bTNydzFhMVZSbzJzRWI1TnRTSWRBc9IBeEFVX3lxTFBkdWhycFdvMkdPZDJVay1FcVh2NUtwMDgxOWxtb2YyaW1Nd01YdGsxNG5MczhIXzQ5bjNPU3hobnRRb1JJRm42elVjR1BJejA4WlI0MU9aak03dUlnVjdSb2c1d1FBT2dSc3FGeHNuMjJXUGY4NEVjVA?oc=5",
+      "summary": "UNIST 총학, 대법원장 탄핵반대 여론 확인…추가 대응 뉴시스",
+      "source": "뉴시스",
+      "published_at": "2026-12-16T05:38:26+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "8300f28d7103dd1258be",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.969489+00:00"
+    },
     {
       "title": "한양사이버대 총학생회, 연말 교류 행사 개최…재학생·졸업생·교수진 한자리에 - 한국대학신문",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUmVlQXRvdHB6X2dPRllXcW9MZDlnUmFXVWtkT2FLSGFUTkZwTEJIZDhoa2ZGNENydFpXb05RWF8xMHRoT0hVYWQtU0N2UDdnTFQ1WnczMF95Q3dESUZ0ZElOcXl4QQ?oc=5",
@@ -1388,6 +1539,18 @@
       "id": "2206daf9dfa914fe6dd4",
       "category": "기타",
       "collected_at": "2026-12-15T09:18:30.654330+00:00"
+    },
+    {
+      "title": "[인터뷰] 충청권 총학생회장들 “여야 떠나 삼권분립·사법부 독립 우려” - 충청투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUGZYNlJnODR0RzNvd2NFZDVyYVBELWhSejZWS21VaEtrTU5aZ0hvN1ZMZVBfaTN3dXNmMTRPU0xtWDJzRFJUa2lld0RFTFFOeGFnZW1IamdwUHVjVXBMOE9pLVZha0RySUVvajBn?oc=5",
+      "summary": "[인터뷰] 충청권 총학생회장들 “여야 떠나 삼권분립·사법부 독립 우려” 충청투데이",
+      "source": "충청투데이",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "0910b8793ec059b05e41",
+      "category": "기타",
+      "collected_at": "2026-12-16T20:40:16.970611+00:00"
     },
     {
       "title": "KAIST 총학생회, 15일 조희대 대법원장 탄핵 관련 성명 발표 - 티제이비",
@@ -3932,6 +4095,18 @@
       "id": "1aab0a391812896e6067",
       "category": "선거·조직",
       "collected_at": "2026-12-01T00:48:23.458126+00:00"
+    },
+    {
+      "title": "[속보] 이펙트, 찬성 득표율 97.2%로 제59대 총학생회 당선 - 이대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01YVowUFBpUzltZlF0ck1nUGppLW5lXzJxelctTWN1Q3cyVm8tVTFuVkthQTQyOE9PZVdJZXpPRFJRNlBsS1dwaTNpbUM3V0tCUWVRaTVseFBISEpYcFZMX0lFb3pueG9Zcmc?oc=5",
+      "summary": "[속보] 이펙트, 찬성 득표율 97.2%로 제59대 총학생회 당선 이대학보",
+      "source": "이대학보",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "ce1927bfd56cc4a3ec14",
+      "category": "선거·조직",
+      "collected_at": "2026-12-16T20:40:20.217517+00:00"
     },
     {
       "title": "충남대 제58대 총학생회 ‘비상’ 당선…찬성률 90.15% - 충청매일",
@@ -19788,52 +19963,6 @@
       "id": "4af70c6dd06601071595",
       "category": "선거·조직",
       "collected_at": "2026-08-17T12:30:27.289858+00:00"
-    },
-    {
-      "title": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5b2VRdThmdDRaQUhBMXRfenN3VXNsYUg3bG1yZUxxYVMySERySnRzX080VXBNMEw0c3FFV0YzWkFRS0pIckEyUVBPYmhHX2lOSDBJSHpfNEhUZ9IBX0FVX3lxTE5kZDlpTVZvcksxUW1JeFptcVc4YklBYl9KWno5Q3E5TTIxRm82cUVESEs1X0cyMzNUNVZlM2t5Z1VuZUxiWEZkQTVHQ0xHTm5uaHRkWENxbXdCN0FZZnlR?oc=5",
-      "summary": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? 경향신문",
-      "source": "경향신문",
-      "published_at": "2025-12-16T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "id": "3e1b077abd9de0c2af61",
-      "category": "선거·조직",
-      "collected_at": "2026-08-01T17:27:26.462122+00:00"
-    },
-    {
-      "title": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? - v.daum.net",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BS0NKTnZZOFA2UDR4dS1PamVDdHlEYU1OdWtSZTlEZF94dHRXNWxZZmtjaE5OTTVtNkxWS1E3TnVOa0pUN1E?oc=5",
-      "summary": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? v.daum.net",
-      "source": "v.daum.net",
-      "published_at": "2025-12-16T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "id": "ad61c8063e2079247ddb",
-      "category": "선거·조직",
-      "collected_at": "2026-08-01T17:27:26.462887+00:00"
-    },
-    {
-      "title": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? - khan.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5b2VRdThmdDRaQUhBMXRfenN3VXNsYUg3bG1yZUxxYVMySERySnRzX080VXBNMEw0c3FFV0YzWkFRS0pIckEyUVBPYmhHX2lOSDBJSHpfNEhUZ9IBX0FVX3lxTE5kZDlpTVZvcksxUW1JeFptcVc4YklBYl9KWno5Q3E5TTIxRm82cUVESEs1X0cyMzNUNVZlM2t5Z1VuZUxiWEZkQTVHQ0xHTm5uaHRkWENxbXdCN0FZZnlR?oc=5",
-      "summary": "꾸려지기도 힘든데···대학 총학생회 선거 ‘부정투표’로 무효, 대학가엔 어떤 일이? khan.co.kr",
-      "source": "khan.co.kr",
-      "published_at": "2025-12-16T08:00:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "feed": "Google News RSS",
-      "id": "9e66bf1602425a34d996",
-      "category": "선거·조직",
-      "collected_at": "2026-08-02T07:55:09.707537+00:00"
-    },
-    {
-      "title": "충북대 총학 선거 후폭풍, 학생총회 소집 운동으로 확산 - 충청리뷰",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YcXRyc2hrbmtqSndKWEpDLV84SWhsV2xkNDVYRVhYa0NXd3M1blprS2htN2NLd3lEdzJqVVZqVjRxV3d0Y1JUTklHZmZTWnFFakNVQzI1RXpRa0U4WUdNYmRRLU9RWGxtSHdoM0J30gFyQVVfeXFMTmNTa0djLVNMUHlXV1R0bjB5ZlNwUHQ0Z196TmZKOS05Z3AwOGtUdWo4YnFFclMxczNJUWRBM0hqVWdGdGU3d216b1l6ZUJEUWVDWm53Zk5ZSnJYZFBHYllNckQwVGJ1TnB5M0p2R2tsV0dB?oc=5",
-      "summary": "충북대 총학 선거 후폭풍, 학생총회 소집 운동으로 확산 충청리뷰",
-      "source": "충청리뷰",
-      "published_at": "2025-12-16T08:00:00+00:00",
-      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
-      "feed": "Google News RSS",
-      "id": "f9e20a6132ce99eeeaa8",
-      "category": "선거·조직",
-      "collected_at": "2026-10-06T04:18:46.966702+00:00"
     }
   ]
 }
