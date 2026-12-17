@@ -1,9 +1,45 @@
 {
-  "updated_at": "2026-12-17T05:40:44.966208+09:00",
-  "item_count": 1682,
+  "updated_at": "2026-12-17T13:15:29.553654+09:00",
+  "item_count": 1688,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
   "items": [
+    {
+      "title": "총학 공동행동 \"대학생 목소리 '복붙' 치부한 김동아, 유감\" - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ycGx5TERPelVWZTNIaVR4ckFnTmJGMVkxMGlKT181dUdSLUthaW9EWGRxaUlKaml4eGcyRHNwcUJWUmRHbm00Y0xSQmlLcUdQT1c0cmZUaXdaUWdSRTVlZXd0T19MZlNHaEVEdEVxS0R4ZHFMenJr0gF0QVVfeXFMTW5YZnhIMWltMFYtSXpWRTdLRWVWRnAwTjJGTVJNbWgwWWZzRVV4T2V6V2VXWXVRNGRyU1Fid1hjZnNlTzk2WGo0ekREakp1SU1qTmpTSjJLb1dxQlhsazFYSUk2ai1RTk5qTFU0SHZzdEg4d0M?oc=5",
+      "summary": "총학 공동행동 \"대학생 목소리 '복붙' 치부한 김동아, 유감\" OhmyNews",
+      "source": "OhmyNews",
+      "published_at": "2026-12-17T03:55:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "8e079210ec216b12c73e",
+      "category": "기타",
+      "collected_at": "2026-12-17T04:15:01.779355+00:00"
+    },
+    {
+      "title": "대학 총학 단체, 與청년위원 '시국선언 복붙' 발언에 \"깊은 유감\" - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwYi1uUWVrRzROR2hMQlpyTGVHREl2aF8weHQ4SktaRGtIQUlEZmJhdzlTd2doN18xSmZuc1FLaV9hb1ZnSHVnblhCbzdvRXhHME9QNWNtZS1CUVdEUGppTDYyTEU?oc=5",
+      "summary": "대학 총학 단체, 與청년위원 '시국선언 복붙' 발언에 \"깊은 유감\" 뉴스1",
+      "source": "뉴스1",
+      "published_at": "2026-12-17T03:40:20+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "93eecadd647de61b414b",
+      "category": "기타",
+      "collected_at": "2026-12-17T04:15:01.779430+00:00"
+    },
+    {
+      "title": "김민석, ‘曺 탄핵’ 여론 악화에 “전·현직 대학 총학생회장 만남 추진\" - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWdxcHRBYk9yRGZHU1NWWXROTWFVRDBoM3k4TkV5U3I5TzkwM3hFYnJzZmExTUgxdC1KbDFmYUhid2NXOHVmZG9SQnRHa2hmajU3dFQ1WXo0NnVGb0FRZzJhdkFzeHVicW1XbUMtalExWWtOVHVQU3hEN1FqclIwMU5lOVFvXzlGVjNETU9pZ9IBowFBVV95cUxPM3ZJSkFraFFtd3JTejlnbDRVb1p1S04wQkxxelYtSDlsUlJ1aTBCTWtKVUJWVnVGMWt5cEFLMHdCZXNvTG04X0xDOG5HakFReExZYmdNXzA2Ykx3eTBXbDJXR3hnVzhDeXFUOXlyRFUtZHVCazBtTDlZYnhZSU1CY0Z3WTJZVy1YVGVfTndVeGJtcVJSUEFQQ08xLURwZnhYX1JV?oc=5",
+      "summary": "김민석, ‘曺 탄핵’ 여론 악화에 “전·현직 대학 총학생회장 만남 추진\" Chosunbiz",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-17T00:08:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4d592cd8e64237223b5e",
+      "category": "기타",
+      "collected_at": "2026-12-17T04:15:01.780840+00:00"
+    },
     {
       "title": "고려대서 조희대 탄핵 대자보 또 훼손…총학, 경찰 고발",
       "url": "https://www.mk.co.kr/news/society/12235895",
@@ -51,6 +87,18 @@
       "id": "fffa38a0773b72986d41",
       "category": "인권·갈등",
       "collected_at": "2026-12-16T20:40:16.969337+00:00"
+    },
+    {
+      "title": "고려대서 '대법원장 탄핵' 대자보 또 훼손…총학 추가 고발 예고 - 데일리굿뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oQU85clo2SHNaNmZUcG43TmQ5R3pkcjRVN2tlX0lkMkp1bDJTbmgzVVJWSWFrTVZlOTRlcG1Lc2pGRjdGekx4RVJlZm1qNTBKbS05RHYxaE9WeVVicXZhZGNJbjR4MERKNGJqa9IBcEFVX3lxTE9pczZxelhUeVB4eDdsTVhVVkhyZU5ybVFoWEVCNXI2aTlPaDY3TjBpRUpiQ2NOTFd1X0g3b1BPTGhHWEZtNEJuNzNHT2dKenNyYlE2aHVCNXp4THcxN3p5MkI3V3VoTk1iYl9Uei1USVM?oc=5",
+      "summary": "고려대서 '대법원장 탄핵' 대자보 또 훼손…총학 추가 고발 예고 데일리굿뉴스",
+      "source": "데일리굿뉴스",
+      "published_at": "2026-12-16T09:28:01+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "e8df11720a99b6904cba",
+      "category": "기타",
+      "collected_at": "2026-12-17T04:15:01.780283+00:00"
     },
     {
       "title": "고려대서 조희대 탄핵 대자보 또 훼손…총학, 경찰 고발 - 매일경제",
@@ -1455,6 +1503,18 @@
       "id": "85bd3c103a4ff3cbc7ed",
       "category": "기타",
       "collected_at": "2026-12-15T09:18:30.653746+00:00"
+    },
+    {
+      "title": "“청년은 민주와 자유 갈망”…KAIST 총학생회도 시국선언 - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVVZiWlNvMVZ4Y2pFRFU4Zk42VnFvYTA1aVQwTWFqTkZXVGRnZHdCeUw2bklpR1NHTnNETzZISFFaRTFES0NRcURqU1Z4eFU0eVpaS21mamNzNFRPVnRxR29n?oc=5",
+      "summary": "“청년은 민주와 자유 갈망”…KAIST 총학생회도 시국선언 미주중앙일보",
+      "source": "미주중앙일보",
+      "published_at": "2026-12-15T01:16:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "07880d5cbc8a5ffc19f8",
+      "category": "기타",
+      "collected_at": "2026-12-17T04:15:01.781122+00:00"
     },
     {
       "title": "고려대 ‘조희대 탄핵 대자보’ 훼손에…총학생회 “형사 고발할 것” - 한겨레",
@@ -3711,6 +3771,18 @@
       "id": "470b712a197874b7f541",
       "category": "선거·조직",
       "collected_at": "2026-12-03T14:19:03.747008+00:00"
+    },
+    {
+      "title": "2027년 총학 `MOMENT' (정)박어진 (부)신상현 당선 - 동의대신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmbTMxRmRuZ25Sa3lZZXBoRm9SRm5yQmsxYlk5eUNocHcwU2xnVjFLSExLTUdyYXNzajdvYTZkSmUyQkVBR19CSWlKSFk0ZXlCeFJXNWZpbkhVRTB3SkpqV253WDNrS2w4RlFj?oc=5",
+      "summary": "2027년 총학 `MOMENT' (정)박어진 (부)신상현 당선 동의대신문",
+      "source": "동의대신문",
+      "published_at": "2026-12-03T05:08:00+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "0184b0b7b63c7c59fa4b",
+      "category": "선거·조직",
+      "collected_at": "2026-12-17T04:15:04.850808+00:00"
     },
     {
       "title": "울산과학대학교, 제44대 총학생회장에 한민지 학생, 부총학생회장에 백종창 학생 당선 - 경상일보",
