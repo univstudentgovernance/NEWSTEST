@@ -1,9 +1,282 @@
 {
-  "updated_at": "2026-12-18T02:30:55.823024+09:00",
-  "item_count": 1720,
+  "updated_at": "2026-12-18T12:36:35.388534+09:00",
+  "item_count": 1745,
   "collection_policy": "RSS metadata only; article pages are not crawled",
-  "failures": [],
+  "failures": [
+    {
+      "query": "대학 학생총회 OR 전체학생대표자회의",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "한국경제",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  ],
   "items": [
+    {
+      "title": "[단독]고대 비대위원장, 총회후 첫 인터뷰…“청년들, 언제든지 일어날 수 있는 존재”",
+      "url": "https://www.mk.co.kr/news/society/12237674",
+      "summary": "2년 만에 열린 고려대학교 학생총회 대법원장 탄핵소추 규탄 결의 가결 모든 토론 발언에 박수 친 학생들 “700명 교착 상태 때는 아찔했지만 추운날 현장에 온 학우들 보며 버텨”고..",
+      "source": "매일경제",
+      "published_at": "2026-12-18T12:18:44+00:00",
+      "matched_query": "",
+      "feed": "매일경제",
+      "id": "f4c5a1458a3149afbf30",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T03:36:10.670695+00:00"
+    },
+    {
+      "title": "민주당 부대변인, “정치적 구호에 속거나 극우세력 현혹되지 말아야”",
+      "url": "https://www.khan.co.kr/article/202612181124001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "18일 새벽에 고려대학교에서 조희대 대법원장 국회 탄핵소추 규탄 결의안 논의 관련 학생총회가 열리고 있다. 연합뉴스봉건우 더불어민주당 상근부대변인이 18일 대학가의 조희대 대법원장 탄핵소추 반대 성명이 이어지는 것과 관련해 “정치적 구호에 속거나 극우 세력에 현혹되거나 하지 말라”며 “비판도, 의견도 우리 민주당에 직접 주셨으면 좋겠다”고 말했다.당 전국대···",
+      "source": "경향신문",
+      "published_at": "2026-12-18T03:36:09.281014+00:00",
+      "matched_query": "",
+      "feed": "경향신문",
+      "id": "37fac8c119fbdd6a8a34",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T03:36:09.281860+00:00"
+    },
+    {
+      "title": "“난관 극복 메시지도 없이 예산만 자랑하나” 與중진도 지도부에 쓴소리",
+      "url": "https://www.donga.com/news/Politics/article/all/20261218/135224903/2",
+      "summary": "더불어민주당 5선 중진 박지원 의원은 18일 고려대 총학생회가 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 것을 언급하며 “얼마나 많은 비난이 우리에게 쏟아지고 있는데, 지도부가 명쾌하게 ‘어떻게 하겠다’, 단호하게 ‘어떻게 처리하겠다’ 하는 것을 저희들은 요구하고 있다”고 밝혔다. 조 대법원장 탄핵을 둘러싼 당내 잡음이 나오면서 위기론이 고개를 들자 공개적으로 쓴소리한 것이다. 박 의원은 이날 오전 전남광주 북구 인공지능산업융합사업단에서 열린 현장 최고위원회의에서 종료 직전 발언 기회를 얻어 “지금 어제, 오늘 새벽까지 고대 학생들 2000여 명이 질서있고 감동적인 회의, 토론 끝에 성명을 발표했다”며 이 같이 말했다. 이어 곧바로 이재명 대통령의 지지율이 최저치를 기록한 것을 언급했다. 한국갤럽이 15∼17일 전국 유권자 1004명을 대상으로 실시해 18일 발표한 여론조사(전화면접 방식, 95% 신뢰수준에 표본오차 ±3.1%포인트, 자세한 사항은 중앙선거여론조사심의위원회",
+      "source": "동아일보",
+      "published_at": "2026-12-18T03:24:00+00:00",
+      "matched_query": "",
+      "feed": "동아일보",
+      "id": "20c708d02bfd6b716001",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T03:36:31.729556+00:00"
+    },
+    {
+      "title": "총학생회 공동행동, 대법원장 탄핵 총의 조사 나선다 - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGSjJNcHlLWGM5OUFoOXlOOXctT2RSTnUzcEFYWnhYQmpLdkluWnNSMEZsR3duR2lHR3MwWW01ZU5XM2pjMWpfTEZjTkJqTnBkM1RydS1CdXlyWWJ3WHVNeFQ4eUtidGw4ZllXaU8zWXhsTFdjbUxz0gF0QVVfeXFMT1R1SmtDTC1yMmg0TlhYMmltSmRNa0JvR2hkZUg4VXo5ZmJraVJQeVplYXZsaTFwallQaUU0bTNTN21yd0x4ZWRvVEtXREFBUGpKUWZScjlZYVAxYWp6ZUlaajBwVFk5WXg4U3U3SWg5dGtFT3E?oc=5",
+      "summary": "총학생회 공동행동, 대법원장 탄핵 총의 조사 나선다 OhmyNews",
+      "source": "OhmyNews",
+      "published_at": "2026-12-18T03:19:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "e225328181df8b7c2308",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.239870+00:00"
+    },
+    {
+      "title": "고려대 총학생회의 대법원장 탄핵반대 선언...“여기서 머물지 말라!” - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qbVFLNFFpamRjclUtUC1JVE9MZXpWRUY2MGQzOWRWNDFCMUg4LTRoT0ZoQWxwWVBucDVPWkIxVThuZw?oc=5",
+      "summary": "고려대 총학생회의 대법원장 탄핵반대 선언...“여기서 머물지 말라!” 브레이크뉴스",
+      "source": "브레이크뉴스",
+      "published_at": "2026-12-18T02:46:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "f2d02de36c70fcee0562",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240018+00:00"
+    },
+    {
+      "title": "고려대 총학, ‘曺 탄핵 규탄 결의’ 가결 - 한국아이닷컴",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UclV6dWNTQ0RhYmpybGFieUdVQ2hlazVwa0Z2QVFRV3lWaTVvRzBieGwxS1JJaGdETzItY0k3YnVPYkhwQTEySHAxSjBsY0Z1MmJaRTZqQVJBR3ZDZnFwaFVUWnFEQklfVU0w0gFvQVVfeXFMTU5Hd3dLNW5pSC1RZm1nYU8zTEtybDhNRU45UG83ZmpyczRtbE41U043NXhoZy1ydDRmSm80RTFFeFRCT0k5NE0yTDRzbDhlaXZCWmpxVjd6U09idFQyUXBfRVZJb0w4Ulp6b3NyY0xv?oc=5",
+      "summary": "고려대 총학, ‘曺 탄핵 규탄 결의’ 가결 한국아이닷컴",
+      "source": "한국아이닷컴",
+      "published_at": "2026-12-18T02:27:29+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "8b753a119d9ae3713e43",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240079+00:00"
+    },
+    {
+      "title": "고려대 새벽 학생총회 불씨, 대학가 번질까…학생자치 위기·종강·찬반 갈등 3대 벽 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVGRpYWtIS3hZQmtZZko4MHFBZVFXWHVpNHhYbUNkS1hSZnQ1Q1BwM3YxcXdQTWJSRDJTanQySHFZbXk5WDA1TTU3a2lLaTBsdVVMaVc1d3hOd9IBWEFVX3lxTE1Dd0gtSjZxb25zcEs5b1lCN1hYbnNzWG9VVUJsYU1ySF9yeFY3VU1TZFhlNGN1eVJDek43X3VhUVZkY0tOdHFCR3hMR3lwVkx3ZWdLMDhpSXE?oc=5",
+      "summary": "고려대 새벽 학생총회 불씨, 대학가 번질까…학생자치 위기·종강·찬반 갈등 3대 벽 아주경제",
+      "source": "아주경제",
+      "published_at": "2026-12-18T02:20:46+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "id": "710c13de96f221943018",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T03:35:51.961693+00:00"
+    },
+    {
+      "title": "[이슈논단] 고려대 총학 결의안 채택을 보며… 청년의 외침을 외면하는 권력에 미래는 없다 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjUEVlYWlIcHhPcjM5Nm5lZmxhVGJZZ0d6ZXhNR1Btb193RWxuX3RxYS1RdzVVVTdEakoxT0p3bm9jRWE2WC16VmU2Q2lnRHJQdlBfRzhnaEk1Qk1FX0MwTHpKbU5rVDZYT1E?oc=5",
+      "summary": "[이슈논단] 고려대 총학 결의안 채택을 보며… 청년의 외침을 외면하는 권력에 미래는 없다 천지일보",
+      "source": "천지일보",
+      "published_at": "2026-12-18T02:04:09+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "4a5f9c651d6a8ff59d17",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.239952+00:00"
+    },
+    {
+      "title": "동대문구, 대학 총학생회장 및 청년 창업가까지 청년정책 수립에 참여 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVU1hS2JWUGlYZEJ6azZjUmZNN0IxeC02U1U2YXVWeG9RdHJVOVllREJxQW53OVp1VFZTZUprU0pKTGtVSHJLZUNGN19MUTVnQTBWS1BUUnduekVKUFpDZVNwN3Y5TUxab1Jqa2pn?oc=5",
+      "summary": "동대문구, 대학 총학생회장 및 청년 창업가까지 청년정책 수립에 참여 국제뉴스",
+      "source": "국제뉴스",
+      "published_at": "2026-12-18T01:45:42+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "62fb82bd6a10125cd6c6",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.241081+00:00"
+    },
+    {
+      "title": "경찰, 고려대 대자보 훼손한 30대 남성 검거…외부인 소행",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899144&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 고려대학교 캠퍼스 내에서 조희대 대법원장 탄핵 찬반 대자보가 훼손된 일과 관련해 총학생회가 지난 15일 고발장을 제출하며 법적 대…",
+      "source": "SBS 뉴스",
+      "published_at": "2026-12-18T01:32:33+00:00",
+      "matched_query": "",
+      "feed": "SBS 뉴스",
+      "id": "31e851750f509c0be997",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:36:05.126232+00:00"
+    },
+    {
+      "title": "\"조희대 탄핵 규탄\"…고려대 이어 대학가 확산 조짐",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899173&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 18일 새벽 서울 성북구 고려대학교에서 열린 조희대 대법원장 국회 탄핵소추 규탄 결의안 논의 관련 학생총회에서 학생들이 각 단과대…",
+      "source": "SBS 뉴스",
+      "published_at": "2026-12-18T01:31:34+00:00",
+      "matched_query": "",
+      "feed": "SBS 뉴스",
+      "id": "f7e94ac8993175348f29",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T03:36:05.126264+00:00"
+    },
+    {
+      "title": "동대문구 청년정책 직접 만든다...대학 총학생회장부터 청년 창업가까지 - SK브로드밴드 회사소개",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PRERwTy1GZHFtaWVvT1JYb0tuRXRTckszT0x1SkRyS3VRWXBMNkdhZlBmLTNVS1hPc3RYOWxJSW0yaEcyaW51Z3ZZMG1YWlhYMXNjOHVjaXNPZy1tLWZsYU1HcmMyRlExVHJpeFBiTWM?oc=5",
+      "summary": "동대문구 청년정책 직접 만든다...대학 총학생회장부터 청년 창업가까지 SK브로드밴드 회사소개",
+      "source": "SK브로드밴드 회사소개",
+      "published_at": "2026-12-18T01:23:33+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "a7ee1751c124a53ef358",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240130+00:00"
+    },
+    {
+      "title": "동대문구, 총학생회장·청년 창업가 등 청년정책 수립 참여 - 서울동북신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yeXJkYzBvS0k2b0VUaTZWMGZrY1MwRFJwYm1HZmhabWV0cDdSN2FLeFJ6TFktbF9aX3lNb0NwdUZZNklxT1FXM01scVpZWFNETWhuR0h2SkNMbUhtZ0JaT19seC03RDU3VHlSdA?oc=5",
+      "summary": "동대문구, 총학생회장·청년 창업가 등 청년정책 수립 참여 서울동북신문",
+      "source": "서울동북신문",
+      "published_at": "2026-12-18T00:05:50+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "75d1f20808e62b98bafa",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240236+00:00"
+    },
+    {
+      "title": "동대문구, 대학 총학생회장부터 청년 창업가까지 청년정책 수립에 참여 - 대한투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oYnZGUi1UXzlmb2Y2ZVNPQ0VWN0JJcUxNU0piWG5zcDFiM0o2OEJZNl9SNlpDNnlTVGNiVzJlek1Ca3JlMTE5eEMzRk9JRXpIdUVJODV5RUlrcW90bFhHbWF6NzE1aDU0Vmc?oc=5",
+      "summary": "동대문구, 대학 총학생회장부터 청년 창업가까지 청년정책 수립에 참여 대한투데이",
+      "source": "대한투데이",
+      "published_at": "2026-12-18T00:05:34+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "58003c1cd3433281642a",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240343+00:00"
+    },
+    {
+      "title": "겨울밤 꼬박 세운 고려대, 2년 만의 총학...'탄핵 규탄 결의' 채택 [뉴스UP] - YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PTjBUV2p1endpSE1mU19zeEtGV05JZzFGbWEzQm4xVFhzLS1mWDloMXZLc241MDY1YjZOV001RVlxY1pkeEJ1VmJualFER3B6U3hmb2RvOHFWdmFzd3c?oc=5",
+      "summary": "겨울밤 꼬박 세운 고려대, 2년 만의 총학...'탄핵 규탄 결의' 채택 [뉴스UP] YTN",
+      "source": "YTN",
+      "published_at": "2026-12-17T23:42:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "947ee880c917bcd1715e",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240253+00:00"
+    },
+    {
+      "title": "동대문구, 대학 총학생회장·청년 창업가 참여 청년정책위원회 구성 확대 - 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWX1h1OW00U3V6MFdDTzBwRXhlUFZIcXZRMWNTWU1rNVZyY2d0bW9fN2tKMkZaam1tM2FaaXhRZWRaZmlwWDdVRjlfVXk1NFZlUXBoR1FHSWNHRVBvQ3dLSVhUQVRZaE9VX2RNdDdR?oc=5",
+      "summary": "동대문구, 대학 총학생회장·청년 창업가 참여 청년정책위원회 구성 확대 전국매일신문",
+      "source": "전국매일신문",
+      "published_at": "2026-12-17T22:07:09+00:00",
+      "matched_query": "대학 총학생회 축제 OR 복지 OR 공약",
+      "feed": "Google News RSS",
+      "id": "89bc21c1847f5829ded8",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:58.466705+00:00"
+    },
+    {
+      "title": "대학총학생회 선거 추이 - OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1abzJZU1BweEhOZVhBdS1jRklvdngxd29uWVd2MmJTU192dlJibjRENXJPb3B5MVhlN29lY01FdmdDeDUtOXI3STU5X2VpSVhTdlRTR0xxNXRLS3M0SFpCQWY1T2lPandheTJzMzdaRlFUSmEzb1dkVg?oc=5",
+      "summary": "대학총학생회 선거 추이 OhmyNews",
+      "source": "OhmyNews",
+      "published_at": "2026-12-17T22:02:18+00:00",
+      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
+      "feed": "Google News RSS",
+      "id": "20f2f6e2d2ef5a47cebe",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T03:35:53.679652+00:00"
+    },
+    {
+      "title": "탄핵 역풍에 청년 민심 수습 나선 與…오늘 대학 총학생회장들 만난다 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Gd1NPdVZuenJZSnlrd1drRk1QNVJvTjJFT3NaX05jX21hSlFpUmV6Wk1zUXB5NVZvSE1sTFhhYWJuYnA2cHM1SUstdHFIaTV6emc?oc=5",
+      "summary": "탄핵 역풍에 청년 민심 수습 나선 與…오늘 대학 총학생회장들 만난다 서울경제",
+      "source": "서울경제",
+      "published_at": "2026-12-17T22:00:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "3a399c3c77d4e8062df2",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240050+00:00"
+    },
+    {
+      "title": "새벽을 깨운 고대 총학 2151명, 조희대 대법원장 탄핵소추 규탄 결의안 가결…고준호 “청년들 소신 존중해야” - 투어코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZjlHZEVHRHBMOXNtWHdOZ2QxX0JDdVZRLU9KdnR5TEk3bG5rMURvYWcyNjFBNV9FLVNvaWFIUmNfUXhvWUdpQ1dpVjdFd1ljZm5YOVIxMEVXZEpwUE56OUwwa0pPS1JibGl4bW1n?oc=5",
+      "summary": "새벽을 깨운 고대 총학 2151명, 조희대 대법원장 탄핵소추 규탄 결의안 가결…고준호 “청년들 소신 존중해야” 투어코리아",
+      "source": "투어코리아",
+      "published_at": "2026-12-17T21:57:18+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "616896bca3f5c2a82a65",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240113+00:00"
+    },
+    {
+      "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898726&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "오늘 새벽 고려대학교 학생들이 2,200명 넘게 모여서 대법원장 탄핵소추를 규탄하는 결의안을 공식적으로 채택했습니다. 내란 이후 2년 만에 열린…",
+      "source": "SBS 뉴스",
+      "published_at": "2026-12-17T21:30:06+00:00",
+      "matched_query": "",
+      "feed": "SBS 뉴스",
+      "id": "0d529ad79464c8aa7e0c",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T03:36:05.126587+00:00"
+    },
+    {
+      "title": "與 “공개토론” 野 “연대 용의”… 총학 질의에 답변 [대법원장 탄핵심판] - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tX0tTUXB6ZnJqbVptM1RGakp3T3J6XzlDV3hfTzFLUE1YYnU2QlRLTGdfWTNxQXpFTlN6QWhWaDRqbmVubXltU1h1TWY2bEl5cmM3OTJrYUF2RGdUYk04V1Nyb2c4RGFYU1B3?oc=5",
+      "summary": "與 “공개토론” 野 “연대 용의”… 총학 질의에 답변 [대법원장 탄핵심판] 세계일보",
+      "source": "세계일보",
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "d6865c8afb33357f8465",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.240146+00:00"
+    },
+    {
+      "title": "새벽 3시, 2200여명 모였다…고려대 총학, ‘曺탄핵 규탄 결의’ 채택 - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UZE01Tm5VcWFmOFdZQk00cFdzenp6LUEwNVQxRHpUTkMxeDRVNVZPV3VZMS1EWTlxZF9ackQ5UEthcmZGSlJwdGYyZU1nMkUxSURZSG9LT1lmR05EVExhTE5B?oc=5",
+      "summary": "새벽 3시, 2200여명 모였다…고려대 총학, ‘曺탄핵 규탄 결의’ 채택 미주중앙일보",
+      "source": "미주중앙일보",
+      "published_at": "2026-12-17T20:56:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "39d17fc4e5f98f755b46",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.239969+00:00"
+    },
     {
       "title": "대학가도 曺탄핵 규탄 … 고려대, 학생총회 소집",
       "url": "https://www.mk.co.kr/news/society/12237077",
@@ -639,6 +912,18 @@
       "id": "18eac7aefc8ea170f4f5",
       "category": "인권·갈등",
       "collected_at": "2026-12-16T05:28:30.622565+00:00"
+    },
+    {
+      "title": "‘조희대 탄핵’ 찬반 목소리 커지는 대학가…16개大 총학 공동행동 돌입 - 투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05UFZiTFlTTzFldDBPZldrYTg5cGpIUTlxMVZLdHAyMlBiQkEwcndZa3dZMjAyLWt2amdfeFdLcUxRUkxXelFCTEtQamc4Y2c1aHhSa2kwSU9nWXNwa3dzelhSMElhLURia1hZ0gFvQVVfeXFMTWFzSVR3UkdyZkJTanFSQjR1dHZRQVE5MTRDbWpVVjNTTEdKSmN1eDJESFd0N3R6Qi0zWktyZXdWXzJ4SmVLQ2p4QkJZd0ZHX20ySU13TlpYZHdyM3VnLTdTYmxMYUgyVXhzTFRyRktr?oc=5",
+      "summary": "‘조희대 탄핵’ 찬반 목소리 커지는 대학가…16개大 총학 공동행동 돌입 투데이신문",
+      "source": "투데이신문",
+      "published_at": "2026-12-16T02:07:25+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "c2a41c4ca4e5317a8a02",
+      "category": "기타",
+      "collected_at": "2026-12-18T03:35:50.241097+00:00"
     },
     {
       "title": "고려대 총학, 2년 만에 학생총회 소집 … '조희대 탄핵' 규탄안 논의 - 뉴데일리",
@@ -1997,6 +2282,18 @@
       "collected_at": "2026-12-16T20:40:16.970611+00:00"
     },
     {
+      "title": "서울대서 '조희대 탄핵 찬성' 시국선언‥총학 반대 성명 반박 - MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tY3djWGktNk5jUnFEQzRGSlZwbjEyVlhEZkNvaFVFWDRXNFl3bi1lanEwV0oySjg1djEyZ0tDNTdRb1g3M1lLYkdwYlU1Sk5TUndQZTZUMDV6WGRqT3dOOGhLdk9abW1FNkVxZWxsbFpaZkF0ZnRmbNIBeEFVX3lxTE9VVENVOHhYRlVSc0JBV2dlUjdEZ3pTSjVUdHpyN2FIb3p6eE14SEU1VmhxV2ZsYlhVbS1ON21uUG9Qc2xBUlpVNXJ3QTdXN090MXZRX0tQOHBGVlFZaHFBdGdobHIwOEE5RTRJcy10UHQybXMwUW5FUw?oc=5",
+      "summary": "서울대서 '조희대 탄핵 찬성' 시국선언‥총학 반대 성명 반박 MBC 뉴스",
+      "source": "MBC 뉴스",
+      "published_at": "2026-12-14T07:17:39+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "1939083f6202de48c6da",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-18T03:35:50.240866+00:00"
+    },
+    {
       "title": "KAIST 총학생회, 15일 조희대 대법원장 탄핵 관련 성명 발표 - 티제이비",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoRTI4LXk5Q0k5QkdOcnVOQXNqT2ZYOUhncFBjSWZZX3FYczk0VFJ2UGVTbzYxd1lTMVIweFBCYWNjSUhDZ3VGTU5RTldlR0VTelNUZk1YbWpLN1VfaENZOWJn?oc=5",
       "summary": "KAIST 총학생회, 15일 조희대 대법원장 탄핵 관련 성명 발표 티제이비",
@@ -2043,6 +2340,18 @@
       "id": "fb0d6359429015bbd1d7",
       "category": "인권·갈등",
       "collected_at": "2026-12-15T09:18:30.654464+00:00"
+    },
+    {
+      "title": "조희대 탄핵소추에 카이스트도 성명 낸다 … 투표자 88% 총학 대응 찬성 - 뉴데일리",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ObFU3RDJsRW5zM1lFQjhjQWlqUkN1Nk1xTmxPVXpRdDhmeGZYemlPZmVzTkRGb3JYTGVaZVIxa3hhSTAzV1NNM2Zham04SXhSUElUa0MtMkp1QTZERE13QUVlLV9VbDR3ZWJVOGpfLWQ0cU9mcVFadlo0VdIBgAFBVV95cUxOWE11Ui1aV3pxckFQV0NPUlVBVFF2M1JJeUVjSGdFejFZSm1EVkJlczRxM215VkhGbl9UenFvN2lNRGJZU0lVT1U0Q3NtX1plUFV5V2hhTkFSQ09RcWJrSnE4REZWNXNENERpY1lKNnl0OWRodnZEVjJfaU9wQnJZNg?oc=5",
+      "summary": "조희대 탄핵소추에 카이스트도 성명 낸다 … 투표자 88% 총학 대응 찬성 뉴데일리",
+      "source": "뉴데일리",
+      "published_at": "2026-12-14T05:14:52+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "3698bdfab72de53956eb",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-18T03:35:50.241165+00:00"
     },
     {
       "title": "부산대 총학 “삼권분립 수호해야” - 채널PNU",
