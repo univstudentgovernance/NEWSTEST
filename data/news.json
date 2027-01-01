@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:56:47.877811+09:00",
+  "updated_at": "2027-01-02T04:19:47.827824+09:00",
   "item_count": 2000,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "failures": [],
@@ -9,12 +9,108 @@
       "url": "https://www.khan.co.kr/article/202701011313001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
       "summary": "지난해 1월 서울 서대문구 연세대학교 학생회관에 등록금 인상을 규탄하는 총학생회의 현수막이 걸려 있다. 정효진 기자장기간 등록금을 동결해온 대학들이 대거 등록금 인상에 나서면서 사립대학의 등록금 의존율이 다시 50%까지 높아졌다. 대학의 재정난을 해소하는 비용이 학생·가계에 집중되지 않도록 정부의 비용 분담을 늘리고 지원 방식도 손질해야 한다는 지적이 나온···",
       "source": "경향신문",
-      "published_at": "2027-01-01T04:56:35.712671+00:00",
+      "published_at": "2027-01-01T19:19:36.981326+00:00",
       "matched_query": "",
       "feed": "경향신문",
       "id": "6762c5f8dd540d04a318",
       "category": "등록금·교육",
-      "collected_at": "2027-01-01T04:56:35.713836+00:00"
+      "collected_at": "2027-01-01T19:19:36.981825+00:00"
+    },
+    {
+      "title": "새해 첫날에도 밤샘대기 대학 총회 해 넘겨 계속",
+      "url": "https://www.mk.co.kr/news/society/12247828",
+      "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학가의 움직임이 해를 넘겨서도 이어지고 있다. 겨울방학이지만 오는 7일까지 전국 17개 대학·캠퍼스에서 학생총회가 추가로 열릴 예정이다. 일부..",
+      "source": "매일경제",
+      "published_at": "2027-01-01T17:26:18+00:00",
+      "matched_query": "",
+      "feed": "매일경제",
+      "id": "b5c35ab08942fefab8ac",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:40.217604+00:00"
+    },
+    {
+      "title": "與 “대학생 아니라 국민과 더많은 소통”… 탄핵 찬성 여론전 나서",
+      "url": "https://www.donga.com/news/Politics/article/all/20270101/135304532/2",
+      "summary": "더불어민주당 김민석 대표가 1일 “조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다”고 밝혔다. 2차 총궐기를 예고한 대학생들이 늦어도 5일까지 민주당과 이재명 대통령의 입장 표명을 요구한 가운데 김 대표가 탄핵소추 철회 요구를 일축한 것이다. 김 대표는 이날 서울 여의도 중앙당사에서 열린 신년인사회에서 조 대법원장 탄핵을 올해 당의 3대 과제 중 하나로 꼽으며 이같이 말했다. 김 대표는 “헌법재판소 탄핵 심리에 성실하게 임하며 헌재에 신속하고 공정한 판단을 구하겠다”며 “원내 5당이 힘을 합쳐 조 대법원장의 위헌·위법한 행동에 확실한 책임을 물을 수 있도록 총력을 다하겠다”고 했다. ‘민주헌정질서 수호를 위한 전국 대학 총학생회 공동행동’은 지난달 31일 대표자회의를 열고 민주당과 이 대통령의 응답을 지켜본 뒤 8일 서울 여의도에서 2차 총궐기를 열지 결정하겠다고 밝혔다. 나민석 한국대학총학생회공동포럼 사무처장은 “(민주당이 탄핵소추에 대해) 재론의 여지가 없다고",
+      "source": "동아일보",
+      "published_at": "2027-01-01T16:40:00+00:00",
+      "matched_query": "",
+      "feed": "동아일보",
+      "id": "8610e26d69f1b00e75b9",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:44.158192+00:00"
+    },
+    {
+      "title": "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해” - 채널A",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WOGVRWTg3M2lob0o4TGRTWDUxdGNGSjhSSGl4emRGc01MTWt2WEJRZzZtb2dpTGRUeEpwLXhtMHpQODhhSGI2RWxtNFp3UUtzX0p2STI0dEk0RlRUSGfSAWNBVV95cUxQeG1lWlhvUkdTbk83U1ctT2UxTE11aE5SdmpNUW1zQXdqQWgyWWEyOENrb3lTQ0dwTUdiT1AzXzQ5SDdxVVRLa0hQbUZvLWZ1Nms4bHNBVUFMOXcyMUpOQnVDQmM?oc=5",
+      "summary": "[김하은 총학생회장 인터뷰]“김민석 발언, 사실상 탄핵 철회 요구 거부…민주주의 혼란 느낀 해” 채널A",
+      "source": "채널A",
+      "published_at": "2027-01-01T10:17:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "7a8b854ab41c8caad7fd",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517157+00:00"
+    },
+    {
+      "title": "전국 대학가, 대법원장 탄핵 규탄에 115곳 학생총회… '2년 전' 16곳과 딴판 - 자치의정브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MkUyZ2w4OHdZTXg0UER5RXY0YmpBTE5sOWFQNGVENUI0eWlJU1kxQnhBTjNxN0hPc09FRU13dDh5LVNkLVZVTlZSalVPeTJjUURNajIycGtJTFJNYWtwWA?oc=5",
+      "summary": "전국 대학가, 대법원장 탄핵 규탄에 115곳 학생총회… '2년 전' 16곳과 딴판 자치의정브리핑",
+      "source": "자치의정브리핑",
+      "published_at": "2027-01-01T10:10:58+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "id": "fe8bc4c1087c67df3b8e",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:24.269688+00:00"
+    },
+    {
+      "title": "수원대, 조희대 대법원장 탄핵소추 규탄 결의안 학생총회서 1,214표 찬성으로 가결 - 한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52SUdDTFFrdVExMXp0T05VSjA2ZFJjeEpJZl9JTXhPVVJYX2YzNFhaZEFNbFRxTE83Y2lYbGZqa2dnRzdkUWtqRUgycXRlMXdNTXloU0RCeWZCN0xlS2pRM3VmUlhBUQ?oc=5",
+      "summary": "수원대, 조희대 대법원장 탄핵소추 규탄 결의안 학생총회서 1,214표 찬성으로 가결 한국대학신문",
+      "source": "한국대학신문",
+      "published_at": "2027-01-01T10:06:52+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "id": "13b83b9967a41b0d0737",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:24.269338+00:00"
+    },
+    {
+      "title": "총학 대표자들 '정치권에 경고' - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iejVYaU56VGEzamdQWm0weG5oYzM2UV9PdGRWR28tZHRyMXBLNTEzdW1IMGJ1Ulp6ZWpfOGxQd3JxbVFNWWFGZ2tvX0M1QWxsZnFQdGpELU5UYUFteEtrcmRVc0JpSFNLTUhJMzhGb9IBc0FVX3lxTE5ZeXN6aHhkTWdud1RGMHA3VlVuQ1RQZC1lUjRPaDlmbHNEa05fclJlWDRKeFlVeG1CUnA0alJvbTJQcWdNUGNYWTJOVGRWV0NIcEg3M0ZRaXhiQjJCaS1FR3ZQSGJFOWVwQ3ZSWmR6U3gtQTA?oc=5",
+      "summary": "총학 대표자들 '정치권에 경고' 데일리한국",
+      "source": "데일리한국",
+      "published_at": "2027-01-01T06:11:24+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "0db27efa2da55f3251d5",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517974+00:00"
+    },
+    {
+      "title": "2027년 01월 대학 브랜드 순위, 대학가를 달군 학생총회, 대학 브랜드 순위도 흔들었다 - 스포트라이트유",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNNnNKUHpGUHVqRFEwRWRuUTY3X09uZzR2ZTFjU3c1VXVwcnVKZDNpZVA0b2VBbjI5a0NNUmFlelJiZUYzODVaNWJhWXZ0Sy15elZxOThRYWhHeHZXajQ4QWI0ckxrV2JFanlDYXRPbzl6SHJkdTdnRi1aSVdIbjZBM1poemdsa1JPT3ZCZjhSV01UcTV5TUs1WnNpODlTWXhuLUxuSzd5cHp6TVpTcHh2THBraXJfNlFSd1EzUUVST1pYRVBCS200eVMydTdKa1hqUW9mazlBSHVJT3dMYzd2NWY2ZlQyWjdTVHptVGhnQVYxVWg4MXROZ1I4VW9MUTgxSE5lbUlzUk5GZ2N4X05ZMlc0dXByZmtYQzlfaG5FbUVaTTBUUjMxMXJpS0xMeTgxdmxMdVNqT0FxcWVoUHR2UVRhS3J0Tzhx?oc=5",
+      "summary": "2027년 01월 대학 브랜드 순위, 대학가를 달군 학생총회, 대학 브랜드 순위도 흔들었다 스포트라이트유",
+      "source": "스포트라이트유",
+      "published_at": "2027-01-01T05:48:49+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "id": "266a04b7083b568e4fdd",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:24.269910+00:00"
+    },
+    {
+      "title": "‘청와대, 대학 학생총회 저지 공문’ 허위 게시글 논란…경찰 내사 착수 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNzRwekRNVlBicUU2U2RXV05GMjhWUDdVN0wweTBaal9WRnR3V21TdDRSUHJwYXJOTHRkWS15SmUwUHpEdkVTNUduZHg4UlJDQTRvS2tqSFJRRFNScGgxWGtCRlY2V0dtaVZwbUJmWQ?oc=5",
+      "summary": "‘청와대, 대학 학생총회 저지 공문’ 허위 게시글 논란…경찰 내사 착수 기호일보",
+      "source": "기호일보",
+      "published_at": "2027-01-01T05:46:00+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "id": "25d6e59589f77401beb8",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:24.269300+00:00"
     },
     {
       "title": "‘94년 성균관대 총학생회장’ 박용진 “학생들이 우리보다 낫구나”",
@@ -27,6 +123,18 @@
       "id": "9ce5455641d977987411",
       "category": "기타",
       "collected_at": "2027-01-01T04:56:33.188546+00:00"
+    },
+    {
+      "title": "성균관대 총학생회장 출신 박용진 “학생들 우리보다 낫구나” - 주간경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Wk9HeUJZTHhKNm5oZ3VrVU5vMmpwMHo2Ums1UmdUenhlYnpMV3hHVzhTYzZZNjRMRGluSXI3WWY1Z3pwc05yUkp0aWxUYlNId1BTTklfbTI1TUpVY2c?oc=5",
+      "summary": "성균관대 총학생회장 출신 박용진 “학생들 우리보다 낫구나” 주간경향",
+      "source": "주간경향",
+      "published_at": "2027-01-01T04:37:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "182cdfed622c1c17f2d6",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517072+00:00"
     },
     {
       "title": "전국 대학 총학생회, 오늘 대표자회의…후속 대응 논의 - EBS",
@@ -375,6 +483,18 @@
       "id": "adefce44a5f1fb29c7a3",
       "category": "기타",
       "collected_at": "2027-01-01T04:56:15.799189+00:00"
+    },
+    {
+      "title": "총학 대표들 \"상황 변화 없으면 1월 8일 2차 총궐기\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxenBQSlA0TnczSElrUVByZFhQTVljckoyRFcwMkhLbllKaTJIcDFmRXhyZFppNWVid2l3WVo3LXcxZFh2NTFmeUtpZTgza2xZMm9ydDkxeC1CX3fSAWBBVV95cUxNT0FYTTh6OVVMS3oyS2FoRGd6X3p6VDVZR003dDlTRnpWSjlsRkd5b3JfLUFxZmJHaGtBejJWLUxCaF9Dam1objczbmNfYXJPN2FPWGNBOGpvYmtsdS1mUjE?oc=5",
+      "summary": "총학 대표들 \"상황 변화 없으면 1월 8일 2차 총궐기\" 연합뉴스",
+      "source": "연합뉴스",
+      "published_at": "2026-12-31T09:25:07+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "ec0d597e94cae9e12abb",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517571+00:00"
     },
     {
       "title": "총학 대표들 \"상황 변화 없으면 1월 8일 2차 총궐기\" - 연합뉴스TV",
@@ -833,6 +953,18 @@
       "collected_at": "2026-12-31T19:22:43.987956+00:00"
     },
     {
+      "title": "입장 발표하는 총학 대표자들 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZWxsNWRCREYwUGV6VlNCbXRZX2ZndE1kYU05bWhHYlNRTVdPeG9qT2FSdWFaZ3R5LW4yNEZHZjFmM09tcWdNN1pEaWdxb0piQV9Sc1lmRkZnejjSAWBBVV95cUxQMU53Q2lidzlNM25FY2p1c3F0NUF2SnJtd1pWWXJJS3ZRVUJveUVKZExEbU8zbWZIUjJHUTExZDAyOHIzaWtPOHlWbmd0Z0ZEX0pKODBVMGJ2ZkVkSzNSQXg?oc=5",
+      "summary": "입장 발표하는 총학 대표자들 연합뉴스",
+      "source": "연합뉴스",
+      "published_at": "2026-12-31T07:09:57+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "155e4f484f7ad4e424b5",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517557+00:00"
+    },
+    {
       "title": "전국 대학 총학생회 \"정치권 답변 없으면 1월 8일 여의도 2차 총궐기\" - 대전일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoV2JvU1BnaFNmanBKbVRUcFNPVUpia1dBelpIVkFsZGZWM212QkRRaVBzUEZnMTh2a1lRb2NIQlRNa0hLY3RUSGFDOUttZEJDQlJSVUlINE5DNUE0ZnVuMjdtVFJZX0lmSnpNNTB1Zw?oc=5",
       "summary": "전국 대학 총학생회 \"정치권 답변 없으면 1월 8일 여의도 2차 총궐기\" 대전일보",
@@ -855,6 +987,18 @@
       "id": "fbd3c831f7ddd71c5325",
       "category": "기타",
       "collected_at": "2026-12-31T19:22:43.987681+00:00"
+    },
+    {
+      "title": "대학 총학 공동행동 \"조희대 탄핵 철회 안 하면 1월 8일 2차 총궐기\" - 경북도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lazg2bGdobE00dTlIak0wX1JOeG9uQlAxT0tIRHBOcUJaSVRoYzFVOWQwWU0tZzV4WEJHNWpGc1cxdUhwdGVxdWh5THFGdjBRcU1aY2tZN3NNNVZ5RGZsZjB2c0pScUp0OEE?oc=5",
+      "summary": "대학 총학 공동행동 \"조희대 탄핵 철회 안 하면 1월 8일 2차 총궐기\" 경북도민일보",
+      "source": "경북도민일보",
+      "published_at": "2026-12-31T07:01:27+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "e3f41f865f14389b746b",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.517856+00:00"
     },
     {
       "title": "백브리핑 마치고 퇴장하는 전국 대학 총학 공동행동 - 뉴스핌",
@@ -951,6 +1095,18 @@
       "id": "844f4c063d8774b63d43",
       "category": "기타",
       "collected_at": "2026-12-31T19:22:43.987544+00:00"
+    },
+    {
+      "title": "[속보] 총학 대표자들 \"정치권에 경고…대학생 눈 못 가려\" - 연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FcXRZOGt4djRlTDFzSTh3MkpnVFhjUnJscGtKTzlhbWVZZWN6VUVEdVpxUVF5VjR4ZGM4b3M2Sm1uTGF1a3Z1WEZvVkhtWFdXMS16WFlNY3ladHNUdk5ReC16UmNMTGszZTJRNnlBbENQR3p0?oc=5",
+      "summary": "[속보] 총학 대표자들 \"정치권에 경고…대학생 눈 못 가려\" 연합뉴스 한민족센터",
+      "source": "연합뉴스 한민족센터",
+      "published_at": "2026-12-31T06:49:15+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "94ec27ecc34df5172121",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.518250+00:00"
     },
     {
       "title": "대학총학생회 대표자 회의 \"해가 바뀌어도 학생사회 내 뜨거움 식지 않아\" [현장영상+] - YTN",
@@ -2477,6 +2633,18 @@
       "collected_at": "2026-12-30T04:34:08.651909+00:00"
     },
     {
+      "title": "임기 종료 하루 앞두고…제주대 총학생회장 사상 첫 탄핵 - 제주노컷",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVnFaUWhYbGRfQnFhQnZwLVVtRjRvUjVUMmRhM1J3UERZSzltX0liRm5oTzVrQnlrSDZlMmUtZ0dMT1hXZnM5Qm45ZDFtU2R1TE84?oc=5",
+      "summary": "임기 종료 하루 앞두고…제주대 총학생회장 사상 첫 탄핵 제주노컷",
+      "source": "제주노컷",
+      "published_at": "2026-12-30T01:26:10+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "c75efc9025628d0103bf",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.518237+00:00"
+    },
+    {
       "title": "본교 학생총회, ‘대법원장 탄핵소추안 가결 규탄’ 의결 - 용인대학신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13RWNHZUVXM245Y3JfbGFvNkRYQU5LTmdTV1I3U0dWOHctMkExeGU1b0FoaFpWbWU3SDViOEc2a281SWNwQ3JBc1lkZjNLbC1oTFdNTmxUYWU0c2ctdGVETW5QcjJzZkZrQkMwT2dB?oc=5",
       "summary": "본교 학생총회, ‘대법원장 탄핵소추안 가결 규탄’ 의결 용인대학신문",
@@ -3123,6 +3291,18 @@
       "id": "0ed5492aa6d36ca807a0",
       "category": "기타",
       "collected_at": "2026-12-30T04:34:08.652329+00:00"
+    },
+    {
+      "title": "진주교대 총학생회, ‘대법원장 탄핵 규탄’ 가결 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RUk8ycklLZ3JmcF9NX2xGTklDd2JlVXpZV3BHWkgzTms1SUpENllOcWV3ZGpkNXp6U000X1V2RFlaeWZKRnpreFZuSU5BZGNvaGR2b2tyaXdLRjQ?oc=5",
+      "summary": "진주교대 총학생회, ‘대법원장 탄핵 규탄’ 가결 KBS 뉴스",
+      "source": "KBS 뉴스",
+      "published_at": "2026-12-29T22:57:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "id": "ec0a155e5563a16341d1",
+      "category": "기타",
+      "collected_at": "2027-01-01T19:19:17.518154+00:00"
     },
     {
       "title": "조희대 탄핵 규탄 총학들, 윤석열 계엄 땐 침묵? '거짓' - OhmyNews",
@@ -5355,6 +5535,18 @@
       "id": "e26b6a9f5c4b6af49ab3",
       "category": "의결·자치",
       "collected_at": "2026-12-29T05:34:55.368019+00:00"
+    },
+    {
+      "title": "전남광주 지역 대학 잇따라 학생총회 소집 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZRUd3LVZjQzl1TS1MYWstYzZHTFo2ZmdNZE51S3BjdWhZSFBEV2hLaC1sbnZDZ09rM25NWnFhcWZGRFV1bURPbHZ5dFpIdUJmcjYxQzFPbkk4T3BPMDFmWDJVTkFUUQ?oc=5",
+      "summary": "전남광주 지역 대학 잇따라 학생총회 소집 KBS 뉴스",
+      "source": "KBS 뉴스",
+      "published_at": "2026-12-28T10:14:00+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "id": "e4a39ec099e11c11b4d8",
+      "category": "의결·자치",
+      "collected_at": "2027-01-01T19:19:24.270279+00:00"
     },
     {
       "title": "총학생회장들 31일 다시 모인다…“모든 수단 동원” - 채널A",
@@ -23811,198 +24003,6 @@
       "id": "b7d170317fa21fd97444",
       "category": "선거·조직",
       "collected_at": "2026-12-01T00:48:23.458102+00:00"
-    },
-    {
-      "title": "충남대 제58대 총학생회 ‘비상’ 당선 - 굿모닝충청",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pUkdHRFN5d2xXblY1RzhGRGpkeVB5cnhUSnM4ejQ2OFBsOVMtTGdVZG9FTEhaR0RlM0E3UXA5V29ZaV9kcUE5c1NEYUM3V2I2ZUNVUmh4Uzhxb3FNWWlJQ3AyM2pYX3VvS0didFhfVGtBZw?oc=5",
-      "summary": "충남대 제58대 총학생회 ‘비상’ 당선 굿모닝충청",
-      "source": "굿모닝충청",
-      "published_at": "2026-11-30T05:13:19+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "07765d677d2b21434f92",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964742+00:00"
-    },
-    {
-      "title": "충남대 제58대 총학생회 ‘비상’ 당선 - 디트NEWS24",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HRzBqTmZsdzBCbVFfQ2ZjMlpqaW9pNzBKbl9iOGR1MmlmMS05OWRJYTQ4eDhOMklqZFVSVmh6LVEtaGp6TkZqcFZOYnNUQzhLT2xxNVlvaXJ2OVhGdVhXN2dHcG5lTkVPUmtF?oc=5",
-      "summary": "충남대 제58대 총학생회 ‘비상’ 당선 디트NEWS24",
-      "source": "디트NEWS24",
-      "published_at": "2026-11-30T05:04:05+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "c7852977b43abc2327a5",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964865+00:00"
-    },
-    {
-      "title": "충남대 제58대 총학생회 ‘비상’ 당선…찬성률 90.15% - 타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YX0pIMld0XzViRDEwd1F5bnlhcVZEZk42eU1KQzd2SGRha1loWnU4U05NYjZXN085OXFnSTJMMVlNa1czR0t6cFZGVnV1N3NpUGR0Sg?oc=5",
-      "summary": "충남대 제58대 총학생회 ‘비상’ 당선…찬성률 90.15% 타임뉴스",
-      "source": "타임뉴스",
-      "published_at": "2026-11-30T04:32:13+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "1007159ca0158d439a86",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964784+00:00"
-    },
-    {
-      "title": "동아대 총학생회, 노홍철·이세돌 명사특강 개최 - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZTN5dzVCc2wzZTAzSXpRNG5MOWEyLWpuMmZzSXdLLWJuSnFuZGphOUVoVE1yeXRIV2NlLVpiNVlEa3d6VFNSQWJUbVpwVmpyXzMzXzhoT2tqTm1MZlMxSQ?oc=5",
-      "summary": "동아대 총학생회, 노홍철·이세돌 명사특강 개최 아시아경제",
-      "source": "아시아경제",
-      "published_at": "2026-11-30T03:24:37+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "152e5bac8377f927400f",
-      "category": "기타",
-      "collected_at": "2026-11-30T05:40:14.964841+00:00"
-    },
-    {
-      "title": "충남대 총학생회 '비상' 90.15% 지지로 당선 - 충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56eUpKV1MyTGJGengzQU4xX200azRkTWdla1lPZHh1TVRGSnp5MEJRT2s5TnVRRWNjNDRhOU8tT0Z2eXpHUkpZUHZBLXkyOWxSRTgzcHNZMUt4WEdlNU1sN1psajB1ckNTRHJSRURRc1c?oc=5",
-      "summary": "충남대 총학생회 '비상' 90.15% 지지로 당선 충청일보",
-      "source": "충청일보",
-      "published_at": "2026-11-30T03:10:09+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "e6d0807cae5cc0a16bd2",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964959+00:00"
-    },
-    {
-      "title": "충남대 제58대 총학생회 ‘비상’ 당선… 회장에 철학과 서승환 - 충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzQ2pMR240RWNaWnhMYzUzUGdVVVNNVGkzM1NLdl9sQTJjaU9tM0VTc3RXNEFFaXJUaVQ0Xzdqd1NWblBhNmQtaWxmSWlYOE8zVGJFVWhrVExSUXNTdU1TOXc0OTVwdElDWEljMHBKdTQzREE?oc=5",
-      "summary": "충남대 제58대 총학생회 ‘비상’ 당선… 회장에 철학과 서승환 충남일보",
-      "source": "충남일보",
-      "published_at": "2026-11-30T02:48:45+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "753603d66c6e7448e29b",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964913+00:00"
-    },
-    {
-      "title": "동아대 총학생회, 명사 4인 초청 진로특강에 600여 명 참여 - 중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OanNQb1A3em9NeDE5azlmQlczcFJxUFFKeFpEZHlqOWQ1aVFBd3FJSEtCNHJGQmV3NkstbHdTMXRIdVpLZ2ZMZW8tdjVnS1RpbUVzcll4dXhRMjFkRDVMY2pHV0J3MWZqUHNtSw?oc=5",
-      "summary": "동아대 총학생회, 명사 4인 초청 진로특강에 600여 명 참여 중도일보",
-      "source": "중도일보",
-      "published_at": "2026-11-30T02:43:01+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "b76a8f46a662da6fd8d0",
-      "category": "기타",
-      "collected_at": "2026-11-30T05:40:14.964889+00:00"
-    },
-    {
-      "title": "충남대 제58대 총학생회 ‘비상’ 당선…투표 참여율 53.8% - 충청탑뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xN0VmYlRmWE03X1RzbHdUVGVLR1JLV1NXTkRvNXVJZFUyeHoxRlB5NUt0ZmZVUWlIdlB0QWZQM3NBcTZ5XzRyQU5yN1NkN1VwQ2tMejVGRnZpNERsUFg0Y283Ri0?oc=5",
-      "summary": "충남대 제58대 총학생회 ‘비상’ 당선…투표 참여율 53.8% 충청탑뉴스",
-      "source": "충청탑뉴스",
-      "published_at": "2026-11-30T02:11:43+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "8bb626f919f0d7bc1efc",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964984+00:00"
-    },
-    {
-      "title": "경남대 제59대 총학생회 선거, 이석민·서혜원 학생 당선 - 경남신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS3RuZ3FxTXliX0lvRWtOaXB0VU9yNjFxZnU3SlhoeVJTMlFHZzZzV29STDlFdDJQX0EtYlFidWxwTmRrLUQ4NDkzU1RaeVJMWVBPQ1RPamkzdw?oc=5",
-      "summary": "경남대 제59대 총학생회 선거, 이석민·서혜원 학생 당선 경남신문",
-      "source": "경남신문",
-      "published_at": "2026-11-29T22:40:09+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "0b7b5b1a18baa693d70d",
-      "category": "선거·조직",
-      "collected_at": "2026-11-30T05:40:14.964936+00:00"
-    },
-    {
-      "title": "[보도] 2027 학생회장단 선거 … 총학 ‘도화’ 당선 - 한림학보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tOWtkTjhfdnNUaExEaXNNNjI0R0JOMDA1ZG9SSUJMei00b1dUMUpLUEphN2tFdkFfRUFjdnFFdWRkTWQ4cE5OSXNLVjNQS1hFYW0zTFRUb2ktOENsbVBvb2R1ejgyYmN3RzJJ?oc=5",
-      "summary": "[보도] 2027 학생회장단 선거 … 총학 ‘도화’ 당선 한림학보",
-      "source": "한림학보",
-      "published_at": "2026-11-29T15:00:35+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "feed": "Google News RSS",
-      "id": "5fee485b3cd011f9bdc0",
-      "category": "선거·조직",
-      "collected_at": "2026-12-02T09:57:05.905743+00:00"
-    },
-    {
-      "title": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? - 연세춘추",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hcEtTMUtRQ19TQW5yOVRHLUllQ0NGblhGQlE5VnFwWjRNdHlZQzVGZklBSmVra3BKUUNSNTFCWjdxRFVZY21MeGVUOWhoYXozWlA0RDNjSGFMR0pYU0NjYmM0b01NLVdERm1lZXJyTQ?oc=5",
-      "summary": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은? 연세춘추",
-      "source": "연세춘추",
-      "published_at": "2026-11-29T13:37:50+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "4a5e4dcef8aae68ee5b7",
-      "category": "선거·조직",
-      "collected_at": "2026-11-29T19:48:46.450481+00:00"
-    },
-    {
-      "title": "세 번 공고해도 후보 0명, 총학생회장 뽑기 어려운 대학가 - 한경매거진",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Lcm5aYnh0d2RnelFJelp4NHllR2ZPY3Y2Y0tONXdneVl6QjZCMzh2RDhoMzh4OU80eEpiZndEMkFFQ2pKSWFJVU5ZTlNHS1hWbjREZ2t5b21MblRGS1ctR2JPdzJQaXJuU3lB?oc=5",
-      "summary": "세 번 공고해도 후보 0명, 총학생회장 뽑기 어려운 대학가 한경매거진",
-      "source": "한경매거진",
-      "published_at": "2026-11-29T12:18:00+00:00",
-      "matched_query": "대학 총학생회 선거 OR 비상대책위원회 OR 비대위",
-      "feed": "Google News RSS",
-      "id": "c90ed08cb78d0657dca2",
-      "category": "선거·조직",
-      "collected_at": "2026-11-29T19:48:49.846422+00:00"
-    },
-    {
-      "title": "성균인에게 묻다 – 제59대 총학생회 공약 - 성대신문",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ZjlSU3dDWTkwemNnWko0V2xCYjhWc3lEWmhoWHBhZDNyUFBfZGQ3NGlRU2FRUGxhaVpUQ1RxelN2VWZ5YWttN052bmZRUl9YM2VBUjk5bG5iUmQ4a3hxd3hGMUHSAWhBVV95cUxNRDNvNkUyVVhtcXJuYVFPXzVubXhsbEtrbk4tQ0xOX1djeFFWTG9vVzRCUmY4eEd4UkFZU0FkeVI2UTg0YUl4c0J3U2lHMDE3T2VUakNySFFTZE1mekRmSUF5ZTNHalRmMQ?oc=5",
-      "summary": "성균인에게 묻다 – 제59대 총학생회 공약 성대신문",
-      "source": "성대신문",
-      "published_at": "2026-11-29T10:53:39+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "de7343d46fc4738dd046",
-      "category": "복지·문화",
-      "collected_at": "2026-11-29T19:48:46.450535+00:00"
-    },
-    {
-      "title": "세종총학 선본 ‘FLOW’ 당선 … 3개 단과대도 새 학생회 출범 - 고대신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uel9EV2lrVmo0RVd5RGR0dUYyNTNBUm9HZ3dRYWV6MTVuX29JMC0xanhmWjdKX2NpQ0g4SVdKam93bHZ6V2N5RTBjbEo5R0xHUEN4SDEyaldlSmZSS0tyMjZlZVhxUXV5RGc?oc=5",
-      "summary": "세종총학 선본 ‘FLOW’ 당선 … 3개 단과대도 새 학생회 출범 고대신문",
-      "source": "고대신문",
-      "published_at": "2026-11-27T13:13:42+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "36ab796f9eff948ec22d",
-      "category": "선거·조직",
-      "collected_at": "2026-11-27T20:33:02.136817+00:00"
-    },
-    {
-      "title": "[속보] 2027 총학생회, 전진 이끈다 - 채널PNU",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RYmI5cEtzWlRwQXgtMVlnc2h5dzBBWmlEWFJLbzEwUmNCcE0zWkQwcTc3WkswTVAxd0dHek1PZzRETy02azZrOEJXWVJ4dlZRZ2g3M2RKWVpobURYbXlzT20yRm4xNUcyNGVMR0kyOUFnUdIBdkFVX3lxTE9ES0Z5ZVdUaDd6a2YwbEJfRnZTS2xBWWpSaTBDU0k4UzUwbGx4NU04NUMtMHF6UzJOY1V1Q3FPWDcza1J4bnViX3Q1Q2RTNmVURVhzRzFwTkRtbVBJUWl6LU9lZFBOdFotMnZtVk1CMzFQT0VHMFE?oc=5",
-      "summary": "[속보] 2027 총학생회, 전진 이끈다 채널PNU",
-      "source": "채널PNU",
-      "published_at": "2026-11-27T12:00:00+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "0c07548b20e315c8abc0",
-      "category": "기타",
-      "collected_at": "2026-11-28T05:51:55.180787+00:00"
-    },
-    {
-      "title": "투명성·소통 내세운 세종총학 ‘FLOW’, 학내 시선은 - 고대신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mN3k0YkVsMTNiY0NYS3JtTW1BdWpEaXo5UV81QzQzc2tNeGZtNlhIZS1qeTBNa1F3MU5xY29PMmlFSGF2RWxsRGYyd0NVVkljUkNXLTNhVERtcHg2UjJlSGJ5X3lKQi1MOWc?oc=5",
-      "summary": "투명성·소통 내세운 세종총학 ‘FLOW’, 학내 시선은 고대신문",
-      "source": "고대신문",
-      "published_at": "2026-11-27T11:09:17+00:00",
-      "matched_query": "총학생회 OR 총학",
-      "feed": "Google News RSS",
-      "id": "af26c07b4efac75a42af",
-      "category": "기타",
-      "collected_at": "2026-11-27T20:33:02.136967+00:00"
     }
   ]
 }
